@@ -43,6 +43,7 @@ Useful learning material is scattered across books, videos, classes, essays, pod
 - [ ] Semantic HTML, keyboard operation, visible focus, announced state changes, and readable contrast.
 - [ ] Responsive glossary and topic views with no horizontal overflow at mobile widths or text zoom.
 - [ ] Compact dictionary/newspaper typography and ruled columns rather than oversized boxed cards. At 1440×900, the index fits within one screen and complete guides stay below 3400px in height. At 375×812, the fifteen-topic index stays below 2600px; all topic descriptions remain visible.
+- [ ] Use an original antique-broadsheet composition: a centered oversized serif masthead, marginal editorial notes, an edition rule, warm paper, black-ink headings, justified desktop copy, and primer drop capitals. Resource sections flow down ruled newspaper columns instead of aligned card rows, then reflow to a single reading column on narrow screens.
 - [ ] Keep complete recommendation text visible, with no nested scroll areas. Reflow category columns to the available width and text size.
 - [ ] System typography and lightweight assets; no required third-party fonts, tracking scripts, or media embeds.
 - [ ] CI tests the static site without relying on live third-party resource availability.

@@ -2,6 +2,36 @@ import { expect, test } from '@playwright/test';
 import topics from '../src/data/topics.json' with { type: 'json' };
 import { createCatalog } from '../src/catalog.js';
 
+test('the broadsheet flows complete sections down ruled columns and reflows on mobile', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('./?topic=sales');
+  await expect(page.locator('.resource-card')).toHaveCount(27);
+  const foundations = await page.locator('#section-foundations').boundingBox();
+  const books = await page.locator('#section-books').boundingBox();
+  expect(books.x).toBeCloseTo(foundations.x, 0);
+  expect(books.y).toBeGreaterThan(foundations.y + foundations.height);
+
+  await page.setViewportSize({ width: 375, height: 812 });
+  const mobileFoundations = await page
+    .locator('#section-foundations')
+    .boundingBox();
+  const mobileBooks = await page.locator('#section-books').boundingBox();
+  expect(mobileFoundations.width).toBeGreaterThan(300);
+  expect(mobileBooks.y).toBeGreaterThan(
+    mobileFoundations.y + mobileFoundations.height,
+  );
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  for (const note of await page.locator('.resource-note').all()) {
+    await expect(note).toBeVisible();
+  }
+});
+
 test('the glossary filters and highlights terms while typing without opening a guide', async ({
   page,
 }) => {

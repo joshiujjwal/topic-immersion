@@ -57,6 +57,15 @@ Each phase is an evidence gate: passing checks and human review are required bef
 - [x] With user approval, format `goal.md` locally while leaving it untracked and excluded from publication; the complete `npm run check` release gate now passes.
 - [ ] Obtain human editorial/assistive-technology review and verify a new live deployment before publishing the redesign.
 
+## Phase 6: Antique broadsheet presentation
+
+- [x] Replace the compact wordmark with a centered newspaper masthead, marginal notes, and a ruled edition strip.
+- [x] Use warm paper, black-ink serif typography, justified desktop copy, drop capitals, and compact editorial rules without external fonts or image assets.
+- [x] Flow complete resource sections down three ruled columns rather than aligned rows, with readable single-column mobile and enlarged-text layouts.
+- [x] Observe the new column-flow assertion fail, implement the layout, and pass the complete check: six catalog tests and 24 Chromium tests.
+- [x] Review desktop/mobile index and guide screenshots and the full presentation diff; preserve all fifteen topics and existing search/navigation.
+- [ ] Commit and deploy this presentation revision after review.
+
 ## Parking lot
 
 - Current Google Trends comparisons when access is available.

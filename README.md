@@ -54,8 +54,11 @@ Typing filters entries immediately and highlights matching title text; selecting
 subject opens a newspaper-style guide at a shareable `?topic=<id>` URL. Reload and
 browser back/forward work without a backend. Motion respects reduced-motion settings.
 
-The reading layout uses a compact serif masthead, ruled sections, and
-three side-by-side category columns on wide screens. The primer and starting path
+The presentation takes its cues from antique broadsheets: an oversized centered
+masthead, marginal editorial notes, an edition strip, warm paper, black ink,
+double rules, serif body type, justified desktop copy, and a primer drop capital.
+Complete resource sections flow down three ruled newspaper columns on wide screens,
+rather than sitting in aligned card rows. The primer and starting path
 sit alongside each other; narrow screens reflow into a single reading column.
 All recommendations, annotations, and review dates remain visible, without nested
 scroll areas or truncated text. The desktop topic chooser fits within a 900px-tall
