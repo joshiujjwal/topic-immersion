@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Find a clear starting point and a thoughtful trail of resources for a subject you want to understand."
+      content="An alphabetical glossary for curious minds. Look up a subject and open a curated, newspaper-style learning guide."
     />
-    <meta name="theme-color" content="#f5f3ee" />
-    <title>Topic Immersion — learn a subject from the ground up</title>
+    <meta name="theme-color" content="#f6f2e9" />
+    <title>Topic Immersion — a dictionary for the curious</title>
     <link rel="stylesheet" href="./styles.css" />
     <script type="module" src="./app.js"></script>
   </head>
@@ -18,28 +18,28 @@
       <a class="wordmark" href="./" aria-label="Topic Immersion home"
         >Topic Immersion<span>.</span></a
       >
-      <span class="header-note">A guide to learning deeply</span>
+      <span class="header-note">An index of things worth knowing</span>
     </header>
     <main id="main-content">
       <section class="hero" aria-labelledby="page-title">
-        <p class="eyebrow">Curiosity, with a place to begin</p>
-        <h1 id="page-title">Learn a subject from the ground up.</h1>
-        <p class="hero-copy">
-          Start with the ideas that matter. Then follow a considered trail
-          through books, lectures, films, and the people shaping a subject.
-        </p>
         <label class="search-label" for="topic-query">Search topics</label>
         <form id="topic-search" class="search-form" role="search">
           <input
             id="topic-query"
             name="q"
             type="search"
-            placeholder="Try sales, strategy, violin…"
+            placeholder="Look up a subject or an alias…"
             autocomplete="off"
             disabled
           />
           <button type="submit" disabled>Explore</button>
         </form>
+        <p class="eyebrow">The curious person's glossary</p>
+        <h1 id="page-title">A dictionary for the curious.</h1>
+        <p class="hero-copy">
+          Pick a word. Open a world. First principles, considered reading, and a
+          small trail of good places to begin.
+        </p>
       </section>
       <p id="loading-message" class="catalog-loading" role="status">
         Loading the curated collection…
@@ -57,8 +57,8 @@
         hidden
       >
         <div class="section-heading">
-          <p class="eyebrow">The first collection</p>
-          <h2 id="chooser-title">Choose a subject</h2>
+          <h2 id="chooser-title">Index of subjects</h2>
+          <p id="collection-count" class="eyebrow"></p>
         </div>
         <div id="topic-list" class="topic-grid"></div>
       </section>

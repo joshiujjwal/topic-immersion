@@ -23,6 +23,7 @@ const loadError = document.querySelector('#load-error');
 const announcement = document.querySelector('#announcement');
 const loadingMessage = document.querySelector('#loading-message');
 const searchButton = form.querySelector('button[type="submit"]');
+const pageTitle = document.title;
 
 let catalog;
 
@@ -37,22 +38,52 @@ const setAnnouncement = (text) => {
   announcement.textContent = text;
 };
 
-const makeTopicButton = (topic) => {
+const highlightText = (text, query) => {
+  const fragment = document.createDocumentFragment();
+  const term = query.trim().replace(/\s+/gu, ' ');
+  const start = term
+    ? text.toLocaleLowerCase('en').indexOf(term.toLocaleLowerCase('en'))
+    : -1;
+  if (start < 0) {
+    fragment.append(document.createTextNode(text));
+    return fragment;
+  }
+  fragment.append(
+    document.createTextNode(text.slice(0, start)),
+    element('mark', '', text.slice(start, start + term.length)),
+    document.createTextNode(text.slice(start + term.length)),
+  );
+  return fragment;
+};
+
+const makeTopicButton = (topic, query) => {
   const button = element('button', 'topic-card');
   button.type = 'button';
   button.setAttribute('aria-label', `Explore ${topic.title}`);
-  button.append(
-    element('span', 'topic-card-index', topic.id.slice(0, 2).toUpperCase()),
-    element('span', 'topic-card-title', topic.title),
-    element('span', 'topic-card-summary', topic.summary),
-    element('span', 'topic-card-arrow', 'Explore topic →'),
-  );
+  const title = element('span', 'topic-card-title');
+  title.append(highlightText(topic.title, query));
+  button.append(title, element('span', 'topic-card-summary', topic.summary));
   button.addEventListener('click', () => showTopic(topic));
   return button;
 };
 
-const renderTopicChoices = (topics) => {
-  topicList.replaceChildren(...topics.map(makeTopicButton));
+const renderTopicChoices = (topics, query = '') => {
+  const groups = new Map();
+  for (const topic of [...topics].sort((a, b) =>
+    a.title.localeCompare(b.title, 'en'),
+  )) {
+    const letter = topic.title[0].toUpperCase();
+    if (!groups.has(letter)) {
+      const group = element('section', 'letter-group');
+      group.append(element('h3', 'letter-heading', letter));
+      group.setAttribute('aria-label', `Topics beginning with ${letter}`);
+      groups.set(letter, group);
+    }
+    groups.get(letter).append(makeTopicButton(topic, query));
+  }
+  topicList.replaceChildren(...groups.values());
+  document.querySelector('#collection-count').textContent =
+    `${topics.length} ${topics.length === 1 ? 'subject' : 'subjects'}${query.trim() ? ' found' : ' / A to Z'}`;
   topicChoices.hidden = topics.length === 0;
 };
 
@@ -105,7 +136,7 @@ const makeTopicHeader = (topic) => {
   backButton.type = 'button';
   backButton.addEventListener('click', showAllTopics);
 
-  const title = element('h2', 'topic-title', topic.title);
+  const title = element('h1', 'topic-title', topic.title);
   title.tabIndex = -1;
   const summary = element('p', 'topic-summary', topic.summary);
   header.append(backButton, title, summary);
@@ -241,7 +272,17 @@ const makeResourceSections = (sections) => {
   return collection;
 };
 
-function showAllTopics() {
+const updateRoute = (topicId) => {
+  const url = new URL(location.href);
+  if (topicId) url.searchParams.set('topic', topicId);
+  else url.searchParams.delete('topic');
+  url.hash = '';
+  if (url.href !== location.href) history.pushState(null, '', url);
+};
+
+function showAllTopics(updateHistory = true) {
+  if (updateHistory) updateRoute('');
+  document.title = pageTitle;
   searchInput.value = '';
   topicView.replaceChildren();
   messagePanel.hidden = true;
@@ -250,7 +291,10 @@ function showAllTopics() {
   searchInput.focus();
 }
 
-function showTopic(topic) {
+function showTopic(topic, updateHistory = true) {
+  if (updateHistory) updateRoute(topic.id);
+  searchInput.value = '';
+  document.title = `${topic.title} — Topic Immersion`;
   const resources = new Map(
     topic.sections.flatMap((section) =>
       section.resources.map((resource) => [resource.id, resource]),
@@ -268,14 +312,44 @@ function showTopic(topic) {
   );
   setAnnouncement(`${topic.title} guide loaded.`);
   topicView.querySelector('.topic-title').focus();
+  if (!location.hash) window.scrollTo(0, 0);
 }
+
+const restoreRoute = () => {
+  if (!catalog) return;
+  const topicId = new URL(location.href).searchParams.get('topic');
+  if (!topicId) {
+    showAllTopics(false);
+    return;
+  }
+  const topic = catalog.search('').find(({ id }) => id === topicId);
+  if (topic) {
+    showTopic(topic, false);
+    if (location.hash)
+      document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    return;
+  }
+  topicView.replaceChildren();
+  topicChoices.hidden = true;
+  const reset = element('button', 'text-button', 'Browse all topics');
+  reset.type = 'button';
+  reset.addEventListener('click', showAllTopics);
+  renderSearchMessage(
+    'That topic is not in this collection yet.',
+    'This guide URL does not identify a curated subject. Browse the index to choose one.',
+    [reset],
+  );
+  setAnnouncement('The requested guide was not found.');
+};
 
 const handleSearch = (event) => {
   event.preventDefault();
   if (!catalog) return;
 
   const query = searchInput.value;
+  document.title = pageTitle;
   if (!query.trim()) {
+    updateRoute('');
     topicView.replaceChildren();
     messagePanel.hidden = true;
     renderTopicChoices(catalog.search(''));
@@ -285,24 +359,26 @@ const handleSearch = (event) => {
 
   const matches = catalog.search(query);
   topicView.replaceChildren();
-  if (matches.length === 1) {
+  if (matches.length === 1 && event.type === 'submit') {
     showTopic(matches[0]);
     return;
   }
-  if (matches.length > 1) {
+  if (matches.length > 0) {
+    updateRoute('');
     messagePanel.hidden = true;
-    renderTopicChoices(matches);
+    renderTopicChoices(matches, query);
     setAnnouncement(`${matches.length} topics match. Choose one to continue.`);
     return;
   }
 
   topicChoices.hidden = true;
-  const reset = element('button', 'text-button', 'Browse all five topics');
+  updateRoute('');
+  const reset = element('button', 'text-button', 'Browse all topics');
   reset.type = 'button';
   reset.addEventListener('click', showAllTopics);
   renderSearchMessage(
     'That topic is not in this collection yet.',
-    'Try one of the five subjects we have carefully curated, or browse the collection.',
+    'Try another subject or alias, or browse the carefully curated collection.',
     [reset],
   );
   setAnnouncement('No curated topic matched that search.');
@@ -339,7 +415,8 @@ async function loadTopics() {
     searchInput.disabled = false;
     searchButton.disabled = false;
     renderTopicChoices(catalog.search(''));
-    setAnnouncement('Five curated topics are ready.');
+    setAnnouncement(`${catalog.search('').length} curated topics are ready.`);
+    if (new URL(location.href).searchParams.has('topic')) restoreRoute();
   } catch (error) {
     console.error('Unable to load the topic catalog:', error);
     loadError.replaceChildren(
@@ -360,4 +437,6 @@ async function loadTopics() {
 }
 
 form.addEventListener('submit', handleSearch);
+searchInput.addEventListener('input', handleSearch);
+window.addEventListener('popstate', restoreRoute);
 loadTopics();

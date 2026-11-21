@@ -29,13 +29,32 @@ npm run check
 
 `npm run check` includes formatting, lint, catalog tests, and browser tests. There is no build step. The site is served from `src/`; the Pages workflow deploys that directory as-is.
 
-## Initial topics
+## Curated topics
 
-Sales, Business Strategy, Large Language Models, Violin, and Painting. Search covers those curated subjects and their aliases; it does not generate or fetch arbitrary-topic recommendations.
+The original Sales, Business Strategy, Large Language Models, Violin, and Painting
+guides remain in the expanded fifteen-subject collection. Added subjects: AI Literacy,
+Python, Cybersecurity, Personal Finance, Investing, Data Analysis, Spanish, Cooking,
+Photography, and Climate Science. Search covers reviewed subjects and their aliases;
+it does not generate or fetch arbitrary-topic recommendations.
+
+### Search-interest research
+
+Reviewed [Google's U.S. Year in Search 2025](https://trends.withgoogle.com/year-in-search/2025/us/)
+and [Google's explanation of the report](https://blog.google/products-and-platforms/products/search/year-in-search-2025/)
+on November 21, 2026. These report rising searches, not a ranked list of learning
+subjects. U.S. DeepSeek interest provides adjacent context for AI Literacy; the other
+nine additions are editorial choices, not demonstrated Trends leaders. Direct
+Google Trends Explore requests returned HTTP 429, so no current comparison or
+numeric popularity claim is made.
 
 ## Reading layout
 
-The newspaper-inspired layout uses a compact serif masthead, ruled sections, and
+The landing page is an alphabetical, dictionary-style index with search at the top.
+Typing filters entries immediately and highlights matching title text; selecting a
+subject opens a newspaper-style guide at a shareable `?topic=<id>` URL. Reload and
+browser back/forward work without a backend. Motion respects reduced-motion settings.
+
+The reading layout uses a compact serif masthead, ruled sections, and
 three side-by-side category columns on wide screens. The primer and starting path
 sit alongside each other; narrow screens reflow into a single reading column.
 All recommendations, annotations, and review dates remain visible, without nested
@@ -65,7 +84,8 @@ Do not add speculative recommendations or copied publisher descriptions. Each po
 
 Each topic has ten stable category slots. A populated slot has exactly three directly linked, annotated resources; an empty slot has an editorial reason. Resource records carry a verification date, and three different in-topic resources form the suggested starting path. Recheck links and access claims when revising recommendations.
 
-The launch collection has 138 recommendations across the five subjects. Dates represent
+The original five-subject collection has 138 recommendations; the ten additions
+bring 120 more. Dates represent
 editorial source review, not a guarantee of continued availability. Some providers block
 automated access, require accounts, or change terms; no prices, ratings, or streaming
 availability are inferred. Movies and television are cultural context, not instruction.
@@ -82,13 +102,14 @@ GitHub Actions checks changes before packaging only `src/` for Pages. A successf
 
 ### Verification evidence
 
-The automated suite covers catalog invariants, all five guides, aliases, ambiguous
+The automated suite covers catalog invariants, all curated guides, aliases, ambiguous
 and unknown queries, retryable catalog errors, explicit loading states, narrow-screen
 layout, safe text rendering, and resource-text contrast. Desktop/mobile screenshots
 and provider-link checks are recorded in the development session, outside the Pages
 artifact. A human editorial and assistive-technology review is still recommended;
 automated checks are not a substitute for either.
 
-The current checks include six catalog tests and eighteen Chromium browser tests,
-including doubled text size and desktop/mobile page-height budgets. The deployed HTML, styles, modules, and catalog were
-verified under the real project URL, and the live catalog matched the local file.
+Checks include doubled text size, desktop/mobile page-height budgets, live glossary
+filtering, safe highlights, reduced motion, reloadable guide URLs, and history navigation.
+The initial release's deployed HTML, styles, modules, and catalog were verified under
+the real project URL. This redesign must be checked there again before being called deployed.

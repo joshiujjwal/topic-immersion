@@ -46,10 +46,20 @@ Each phase is an evidence gate: passing checks and human review are required bef
 - [x] Verify the live site, assets, catalog, one search path, and external links.
 - [x] Update README, project instructions, and release evidence after verification.
 
+## Phase 5: Glossary redesign and catalog expansion
+
+- [x] Replace the chooser with an alphabetical dictionary index and top search.
+- [x] Filter entries while typing, highlight title matches safely, and respect reduced motion.
+- [x] Open newspaper-style guides at shareable URLs; verify reload, browser history, unknown IDs, and section fragments under the Pages prefix.
+- [x] Preserve the five launch guides and curate ten additional subjects with 120 checked resources, three distinct starting steps, and specific format omissions.
+- [x] Review U.S. Google Year in Search 2025 and document the evidence limits: these additions are editorial, not a verified top-ten learning-topic ranking; direct Explore requests returned HTTP 429.
+- [x] Review UI diff, content-editor evidence, and responsive screenshots. Pass tracked-file formatting, ESLint, six catalog tests, and 23 Chromium tests, including all fifteen guides and layout budgets.
+- [x] With user approval, format `goal.md` locally while leaving it untracked and excluded from publication; the complete `npm run check` release gate now passes.
+- [ ] Obtain human editorial/assistive-technology review and verify a new live deployment before publishing the redesign.
+
 ## Parking lot
 
-- Shareable topic URLs.
-- Search topics beyond the five curated launch entries.
+- Current Google Trends comparisons when access is available.
 - Content editing interface or external catalog storage.
 
 ## Lessons learned

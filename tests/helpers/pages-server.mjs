@@ -18,7 +18,7 @@ const server = await startStaticServer({
   port: Number(process.env.PORT ?? 4173),
 });
 console.log(
-  'Prefix-aware Pages fixture is available at http://127.0.0.1:4173/topic-immersion/',
+  `Prefix-aware Pages fixture is available at http://127.0.0.1:${server.address().port}/topic-immersion/`,
 );
 
 const cleanup = async () => {

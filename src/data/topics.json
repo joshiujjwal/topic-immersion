@@ -1582,5 +1582,1905 @@
         ]
       }
     ]
+  },
+  {
+    "id": "ai-literacy",
+    "title": "AI Literacy",
+    "aliases": ["artificial intelligence literacy", "everyday AI", "AI basics"],
+    "summary": "Learn to use and question AI tools without confusing fluent output with reliable evidence.",
+    "overview": "Artificial intelligence is a family of techniques for making machines perform tasks such as recognizing patterns, predicting outcomes, and generating material. A useful beginner question is not whether a tool seems human, but what task it can perform, what evidence supports its answer, and what happens if it is wrong. Training data and design choices shape behavior; convincing language does not establish truth. Start with a low-stakes task, give clear context, compare the result with independent sources, and keep private information out of experiments. This guide focuses on judgment, everyday use, and human responsibility, rather than the model-building mechanics covered in the LLM guide.",
+    "concepts": [
+      "Prediction versus understanding",
+      "Training data and bias",
+      "Generative versus predictive tasks",
+      "Context and clear instructions",
+      "Independent verification",
+      "Privacy and human oversight"
+    ],
+    "sources": [
+      {
+        "title": "IBM: What is artificial intelligence?",
+        "url": "https://www.ibm.com/think/topics/artificial-intelligence"
+      },
+      {
+        "title": "NIST: AI Risk Management Framework",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      },
+      { "title": "Elements of AI", "url": "https://www.elementsofai.com/" }
+    ],
+    "startHere": [
+      {
+        "resourceId": "ai-foundation-elements",
+        "reason": "Build a vocabulary for different kinds of AI before choosing tools or accepting claims about them."
+      },
+      {
+        "resourceId": "ai-course-google",
+        "reason": "Try practical tasks with explicit instructions, then inspect the result instead of treating it as an authority."
+      },
+      {
+        "resourceId": "ai-foundation-nist",
+        "reason": "Use a risk framework to decide when a task needs stronger checks, approval, or no AI at all."
+      }
+    ],
+    "sections": [
+      {
+        "id": "foundations",
+        "resources": [
+          {
+            "id": "ai-foundation-elements",
+            "title": "Elements of AI",
+            "url": "https://www.elementsofai.com/",
+            "source": "University of Helsinki / MinnaLearn",
+            "why": "An approachable conceptual introduction that helps distinguish AI terminology from exaggerated claims. Use its exercises to test your understanding before moving to tools.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "ai-foundation-ibm",
+            "title": "What is artificial intelligence?",
+            "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+            "source": "IBM Think",
+            "why": "Maps major AI approaches and applications. Read the vendor framing critically while learning how machine learning and generative systems fit into the wider field.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "ai-foundation-nist",
+            "title": "AI Risk Management Framework",
+            "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+            "source": "National Institute of Standards and Technology",
+            "why": "Connects trustworthy use to evaluation, governance, and the consequences of errors. Start with the overview rather than trying to implement the whole framework.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "resources": [
+          {
+            "id": "ai-book-cointelligence",
+            "title": "Co-Intelligence",
+            "url": "https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/",
+            "source": "Ethan Mollick / Penguin Random House",
+            "why": "Explores ways people can work and learn alongside generative systems. Treat examples as experiments to evaluate, not guarantees about any particular tool.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "ai-book-thinking-humans",
+            "title": "Artificial Intelligence: A Guide for Thinking Humans",
+            "url": "https://us.macmillan.com/books/9781250404855/artificialintelligence/",
+            "source": "Melanie Mitchell / Macmillan",
+            "why": "Sets current systems within a longer history of AI and its limitations. Useful for separating successful pattern recognition from broader claims about intelligence.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "ai-book-compatible",
+            "title": "Human Compatible",
+            "url": "https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/",
+            "source": "Stuart Russell / Penguin Random House",
+            "why": "Examines why specifying a machine's objective is not the same as ensuring beneficial behavior. Its future-facing arguments complement, rather than replace, everyday safety checks.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "resources": [],
+        "omissionReason": "This guide keeps demonstrations inside structured courses, where a tool example can be read alongside its limitations rather than isolated as a productivity trick."
+      },
+      {
+        "id": "podcasts",
+        "resources": [],
+        "omissionReason": "For an initial AI workflow, inspectable examples and written claims are prioritized over conversational forecasts that are harder to check while listening."
+      },
+      {
+        "id": "open-lectures",
+        "resources": [],
+        "omissionReason": "The emphasis is nontechnical judgment and everyday use; the selected introductory courses replace a separate mathematics or model-engineering lecture track."
+      },
+      {
+        "id": "courses",
+        "resources": [
+          {
+            "id": "ai-course-everyone",
+            "title": "AI for Everyone",
+            "url": "https://www.deeplearning.ai/courses/ai-for-everyone",
+            "source": "Andrew Ng / DeepLearning.AI",
+            "why": "A nontechnical introduction to AI projects and their practical boundaries. Learn to ask what a system can actually do before proposing an application.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "ai-course-google",
+            "title": "Google AI Essentials",
+            "url": "https://grow.google/ai-essentials/",
+            "source": "Grow with Google",
+            "why": "Introduces everyday use, prompting, and responsible practice. Compare outputs with your own criteria, and check the provider's current enrollment terms.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "ai-course-ethics",
+            "title": "Intro to AI Ethics",
+            "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
+            "source": "Kaggle Learn",
+            "why": "Adds fairness and ethical reasoning to a tool-first learning path. Work through the examples by identifying who could be affected and what evidence is missing.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "blogs",
+        "resources": [
+          {
+            "id": "ai-blog-mollick",
+            "title": "One Useful Thing",
+            "url": "https://www.oneusefulthing.org/",
+            "source": "Ethan Mollick",
+            "why": "Practical essays connect AI use to work and learning. Follow the experiments and caveats, and remember that individual examples do not establish universal performance.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "ai-blog-hai",
+            "title": "Stanford HAI news and research explainers",
+            "url": "https://hai.stanford.edu/news",
+            "source": "Stanford Institute for Human-Centered Artificial Intelligence",
+            "why": "Research-linked reporting broadens the discussion beyond product launches to education, policy, and social effects. Follow the underlying study when an article makes a claim.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "ai-blog-pai",
+            "title": "Partnership on AI resource library",
+            "url": "https://partnershiponai.org/resources/",
+            "source": "Partnership on AI",
+            "why": "Reports and guidance introduce practical questions about responsible development and deployment. Choose an issue relevant to your use rather than reading every policy document.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "creators",
+        "resources": [],
+        "omissionReason": "Named authors are linked through their substantive books and essays; a separate personality-following list would encourage authority by reputation rather than evaluation of claims."
+      },
+      {
+        "id": "communities",
+        "resources": [],
+        "omissionReason": "Public prompt-sharing groups can encourage uploading sensitive material or copying untested workflows. This beginner path uses documented exercises before community experimentation."
+      },
+      {
+        "id": "screen",
+        "resources": [],
+        "omissionReason": "Fictional intelligent machines are useful cultural images but not evidence of current capabilities, so this practical literacy guide does not use screen stories as instruction."
+      }
+    ]
+  },
+  {
+    "id": "python",
+    "title": "Python",
+    "aliases": ["python programming", "learn python", "python coding"],
+    "summary": "Turn a problem into small, testable instructions using a readable programming language.",
+    "overview": "A program is an explicit set of instructions operating on data. Python gives those instructions a readable notation, but the important skill is learning to describe a problem precisely: what goes in, what should come out, and which cases could break the rule. Values have types; variables refer to values; conditionals choose a branch; loops repeat work; functions package a reusable step. Begin with short programs you can run and explain line by line. When a result is wrong, inspect the input and intermediate state rather than guessing. Small examples, meaningful names, and tests help turn a script into something another person can understand and maintain.",
+    "concepts": [
+      "Values and types",
+      "Variables and state",
+      "Conditionals and loops",
+      "Functions and decomposition",
+      "Collections and iteration",
+      "Errors, debugging, and tests"
+    ],
+    "sources": [
+      {
+        "title": "The Python Tutorial",
+        "url": "https://docs.python.org/3/tutorial/"
+      },
+      {
+        "title": "Think Python, third edition",
+        "url": "https://allendowney.github.io/ThinkPython/"
+      }
+    ],
+    "startHere": [
+      {
+        "resourceId": "python-book-think",
+        "reason": "Learn the basic programming ideas with small exercises instead of memorizing syntax in isolation."
+      },
+      {
+        "resourceId": "python-course-cs50",
+        "reason": "Practice solving problems and testing your reasoning in a structured programming course."
+      },
+      {
+        "resourceId": "python-book-automate",
+        "reason": "Apply the fundamentals to a modest everyday task, using disposable sample files before touching important data."
+      }
+    ],
+    "sections": [
+      {
+        "id": "foundations",
+        "resources": [
+          {
+            "id": "python-foundation-beginners",
+            "title": "Python for Beginners",
+            "url": "https://www.python.org/about/gettingstarted/",
+            "source": "Python Software Foundation",
+            "why": "An official starting map for installation, learning materials, and next steps. Follow the beginner links rather than trying to absorb the whole documentation at once.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "python-foundation-tutorial",
+            "title": "The Python Tutorial",
+            "url": "https://docs.python.org/3/tutorial/",
+            "source": "Python documentation",
+            "why": "Explains core language features with examples. It is especially useful as a reference after a beginner course, since it assumes some familiarity with programming.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "python-foundation-library",
+            "title": "The Python standard library",
+            "url": "https://docs.python.org/3/library/index.html",
+            "source": "Python documentation",
+            "why": "Shows tools already supplied with Python for common tasks. Learn to look up a module's behavior before adding dependencies or inventing a replacement.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "resources": [
+          {
+            "id": "python-book-think",
+            "title": "Think Python, third edition",
+            "url": "https://allendowney.github.io/ThinkPython/",
+            "source": "Allen B. Downey",
+            "why": "Builds programming understanding through small examples and exercises. The notebook presentation lets you compare a prediction with what the code actually does.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "python-book-automate",
+            "title": "Automate the Boring Stuff with Python",
+            "url": "https://automatetheboringstuff.com/",
+            "source": "Al Sweigart",
+            "why": "Connects basic programming to everyday automation. Practice on copies and sample data, especially when a script edits files or interacts with external services.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "python-book-everybody",
+            "title": "Python for Everybody",
+            "url": "https://www.py4e.com/book",
+            "source": "Charles Severance",
+            "why": "A beginner-oriented route from language fundamentals toward working with data. Use the exercises to make the transition from reading code to writing it.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "resources": [],
+        "omissionReason": "The selected courses already supply guided explanations and exercises; this first path favors writing code over collecting additional watch-only tutorials."
+      },
+      {
+        "id": "podcasts",
+        "resources": [],
+        "omissionReason": "Syntax, tracebacks, and program state need to be seen and tested. Audio discussion is postponed until the learner can run and inspect small programs."
+      },
+      {
+        "id": "open-lectures",
+        "resources": [],
+        "omissionReason": "Complete beginner course sequences are listed under courses rather than counting the same video teaching again as a separate lecture section."
+      },
+      {
+        "id": "courses",
+        "resources": [
+          {
+            "id": "python-course-cs50",
+            "title": "CS50's Introduction to Programming with Python",
+            "url": "https://cs50.harvard.edu/python/",
+            "source": "Harvard University / CS50",
+            "why": "A problem-driven course that connects language features to implementation and testing. Attempt the assignments before looking for a worked solution.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "python-course-helsinki",
+            "title": "Python Programming MOOC 2026",
+            "url": "https://programming-26.mooc.fi/",
+            "source": "University of Helsinki",
+            "why": "An exercise-centered progression through introductory and more advanced programming. Build confidence by completing small tasks and responding to their feedback.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "python-course-kaggle",
+            "title": "Python",
+            "url": "https://www.kaggle.com/learn/python",
+            "source": "Kaggle Learn",
+            "why": "A compact practice route for Python constructs used in data work. Use it after basic orientation, rather than as a substitute for general programming foundations.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "blogs",
+        "resources": [
+          {
+            "id": "python-essay-sorting",
+            "title": "Sorting Techniques",
+            "url": "https://docs.python.org/3/howto/sorting.html",
+            "source": "Python documentation",
+            "why": "A focused explanation of ordering data and using sort keys. Experiment with a tiny list so the difference between an in-place operation and a result is visible.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "python-essay-regex",
+            "title": "Regular Expression HOWTO",
+            "url": "https://docs.python.org/3/howto/regex.html",
+            "source": "Python documentation",
+            "why": "Explains pattern matching with examples and cautions. Compare a regular expression with a simpler string operation before deciding which is clearer.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "python-essay-logging",
+            "title": "Logging HOWTO",
+            "url": "https://docs.python.org/3/howto/logging.html",
+            "source": "Python documentation",
+            "why": "Introduces a systematic way to record what a program is doing. Add useful diagnostic context without placing passwords or personal information in logs.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "creators",
+        "resources": [],
+        "omissionReason": "The path links authors' teaching materials directly. Following a separate creator feed is not needed to learn the stable language fundamentals covered here."
+      },
+      {
+        "id": "communities",
+        "resources": [],
+        "omissionReason": "Begin with reproducible exercises and documentation before seeking public debugging help; this also avoids posting private code, credentials, or identifiable sample data."
+      },
+      {
+        "id": "screen",
+        "resources": [],
+        "omissionReason": "Screen portrayals of programming rarely expose runnable Python or testable reasoning, which are the central learning activities in this guide."
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity",
+    "title": "Cybersecurity",
+    "aliases": ["cyber security", "digital security", "online safety"],
+    "summary": "Protect accounts and information by understanding risks, controls, and the limits of trust.",
+    "overview": "Cybersecurity starts with something worth protecting and a realistic account of how it could be harmed. Confidentiality asks who can read information; integrity asks who can change it; availability asks whether it remains usable. A threat can exploit a weakness in software, an account, or a human process. No single control removes every risk, so use layers: strong account authentication, software updates, recoverable backups, and careful handling of unexpected requests. Security also includes detecting problems and recovering from them. Learn defensive habits on your own devices first. Technical exercises belong only in explicitly authorized labs, never on a stranger's system or a workplace network without permission.",
+    "concepts": [
+      "Assets and threat models",
+      "Confidentiality, integrity, and availability",
+      "Authentication versus authorization",
+      "Phishing and social engineering",
+      "Defense in depth",
+      "Detection, backups, and recovery"
+    ],
+    "sources": [
+      {
+        "title": "NCSC: Top tips for staying secure online",
+        "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online"
+      },
+      {
+        "title": "NIST: Cybersecurity Framework",
+        "url": "https://www.nist.gov/cyberframework"
+      }
+    ],
+    "startHere": [
+      {
+        "resourceId": "cyber-foundation-ncsc",
+        "reason": "Apply a small set of defensive account and device habits before exploring technical tools."
+      },
+      {
+        "resourceId": "cyber-course-cisco",
+        "reason": "Learn how threats, systems, and security roles connect in a structured introduction."
+      },
+      {
+        "resourceId": "cyber-foundation-nist",
+        "reason": "Build a broader picture of prevention, detection, response, and recovery rather than expecting one tool to provide security."
+      }
+    ],
+    "sections": [
+      {
+        "id": "foundations",
+        "resources": [
+          {
+            "id": "cyber-foundation-ncsc",
+            "title": "Top tips for staying secure online",
+            "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online",
+            "source": "UK National Cyber Security Centre",
+            "why": "Practical defensive guidance for everyday accounts and devices. Apply the habits to your own setup; its agency context is British, not a statement of US law.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cyber-foundation-cisa",
+            "title": "Cybersecurity Awareness Month",
+            "url": "https://www.cisa.gov/cybersecurity-awareness-month",
+            "source": "US Cybersecurity and Infrastructure Security Agency",
+            "why": "US public-awareness materials introduce concrete actions for reducing common digital risks. Use the educational resources rather than treating campaign slogans as a complete security plan.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cyber-foundation-nist",
+            "title": "Cybersecurity Framework",
+            "url": "https://www.nist.gov/cyberframework",
+            "source": "National Institute of Standards and Technology",
+            "why": "Organizes cybersecurity as an ongoing risk-management process. The overview helps connect protective habits with governance, detection, incident response, and recovery.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "resources": [
+          {
+            "id": "cyber-book-grubb",
+            "title": "How Cybersecurity Really Works",
+            "url": "https://nostarch.com/cybersecurityreallyworks",
+            "source": "Sam Grubb / No Starch Press",
+            "why": "Explains common threats and defensive concepts for beginners. Keep any hands-on experimentation inside isolated, authorized learning environments.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cyber-book-packets",
+            "title": "Practical Packet Analysis, third edition",
+            "url": "https://nostarch.com/packetanalysis3",
+            "source": "Chris Sanders / No Starch Press",
+            "why": "Shows how network evidence can support troubleshooting and investigation. A technical next step after networking basics; older interface examples may differ from current tools.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cyber-book-engineering",
+            "title": "Security Engineering",
+            "url": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
+            "source": "Ross Anderson / University of Cambridge",
+            "why": "A deeper treatment of dependable systems and real-world failure modes. Read selected chapters after the primer, rather than starting with the whole technical text.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "resources": [],
+        "omissionReason": "This defensive beginner guide uses course demonstrations with explicit scope, rather than isolated exploit videos that can detach a technique from permission and context."
+      },
+      {
+        "id": "podcasts",
+        "resources": [],
+        "omissionReason": "Written incident reporting is prioritized because technical claims, indicators, and recommended actions can be revisited and checked against their sources."
+      },
+      {
+        "id": "open-lectures",
+        "resources": [],
+        "omissionReason": "The selected introductory courses integrate explanations with exercises; a separate advanced cryptography or systems-security lecture track would presume prerequisites not taught here."
+      },
+      {
+        "id": "courses",
+        "resources": [
+          {
+            "id": "cyber-course-cisco",
+            "title": "Introduction to Cybersecurity",
+            "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+            "source": "Cisco Networking Academy",
+            "why": "Introduces the field, common threats, and protective thinking before specialized tools. Relate each concept to a device or account you are authorized to manage.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cyber-course-google",
+            "title": "Google Cybersecurity Professional Certificate",
+            "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+            "source": "Google / Coursera",
+            "why": "A structured introduction to security work and technical practice. Review its syllabus and access terms; completing training is not a guarantee of employment.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cyber-course-ibm",
+            "title": "Introduction to Cybersecurity Tools & Cyberattacks",
+            "url": "https://www.coursera.org/learn/introduction-cybersecurity-cyber-attacks",
+            "source": "IBM / Coursera",
+            "why": "Connects threat types to security controls and identity concepts. Treat examples as defensive learning and use only the course's authorized practice settings.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "blogs",
+        "resources": [
+          {
+            "id": "cyber-blog-krebs",
+            "title": "Krebs on Security",
+            "url": "https://krebsonsecurity.com/",
+            "source": "Brian Krebs",
+            "why": "Investigative reporting shows how digital incidents affect real people and organizations. Separate confirmed evidence from speculation when reading a developing story.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cyber-blog-schneier",
+            "title": "Schneier on Security",
+            "url": "https://www.schneier.com/",
+            "source": "Bruce Schneier",
+            "why": "Essays connect technical security with incentives, institutions, and policy. Useful for understanding why a technically plausible control can still fail in practice.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cyber-blog-eff",
+            "title": "Deeplinks",
+            "url": "https://www.eff.org/deeplinks",
+            "source": "Electronic Frontier Foundation",
+            "why": "Adds privacy and digital-rights perspectives to technical security. Distinguish advocacy arguments from instructions and consult jurisdiction-specific sources for legal questions.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "creators",
+        "resources": [],
+        "omissionReason": "Practitioners are represented by source-linked books and reporting; a separate influencer list would not establish whether an individual technique is safe or appropriate."
+      },
+      {
+        "id": "communities",
+        "resources": [],
+        "omissionReason": "Public troubleshooting can expose credentials, network details, or victim information. This first path keeps practice in controlled course environments rather than open incident-sharing forums."
+      },
+      {
+        "id": "screen",
+        "resources": [],
+        "omissionReason": "Dramatized hacking compresses permissions, evidence gathering, and recovery into spectacle; it is excluded from this defensive skills path."
+      }
+    ]
+  },
+  {
+    "id": "personal-finance",
+    "title": "Personal Finance",
+    "aliases": ["money management", "budgeting", "financial literacy"],
+    "summary": "Understand cash flow, borrowing, and financial trade-offs before choosing products or goals.",
+    "overview": "Personal finance is the allocation of limited money across needs, goals, and uncertainty. Cash flow records what arrives and leaves over time; net worth is a snapshot of assets minus liabilities. A budget makes those trade-offs visible, but its usefulness depends on realistic income, expenses, and room for unexpected events. Borrowing brings future costs into a present decision, so compare the terms rather than only the monthly payment. Credit reports record information that can influence access to financial products, and errors matter. Start by understanding your own records and obligations. This is financial education, not a personalized plan, tax guidance, or a recommendation to buy a product.",
+    "concepts": [
+      "Cash flow versus net worth",
+      "Needs, goals, and opportunity cost",
+      "Budgeting and irregular expenses",
+      "Interest and borrowing terms",
+      "Credit reports versus scores",
+      "Reserves and financial resilience"
+    ],
+    "sources": [
+      {
+        "title": "CFPB: Your Money, Your Goals toolkit",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+      },
+      {
+        "title": "CFPB: Credit reports and scores",
+        "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/"
+      },
+      {
+        "title": "FDIC: Money Smart",
+        "url": "https://www.fdic.gov/consumer-resource-center/money-smart"
+      }
+    ],
+    "startHere": [
+      {
+        "resourceId": "finance-foundation-toolkit",
+        "reason": "Make a concrete picture of income, bills, and priorities before selecting a budgeting method."
+      },
+      {
+        "resourceId": "finance-course-fdic",
+        "reason": "Practice the underlying money concepts with educational scenarios rather than experimenting with real financial products."
+      },
+      {
+        "resourceId": "finance-foundation-credit",
+        "reason": "Learn what your credit records mean and how to inspect them as one part of a broader financial picture."
+      }
+    ],
+    "sections": [
+      {
+        "id": "foundations",
+        "resources": [
+          {
+            "id": "finance-foundation-toolkit",
+            "title": "Your Money, Your Goals toolkit",
+            "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+            "source": "US Consumer Financial Protection Bureau",
+            "why": "Worksheets make income, bills, debt, and goals concrete. Select the tools relevant to your situation instead of treating the whole toolkit as a required program.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "finance-foundation-fdic",
+            "title": "Money Smart",
+            "url": "https://www.fdic.gov/consumer-resource-center/money-smart",
+            "source": "US Federal Deposit Insurance Corporation",
+            "why": "A financial-education map for building everyday money skills. Choose the materials for your stage of life and distinguish educational examples from personal advice.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "finance-foundation-credit",
+            "title": "Credit reports and scores",
+            "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/",
+            "source": "US Consumer Financial Protection Bureau",
+            "why": "Explains different credit records and routes for checking or correcting them. Useful before interpreting a score as a complete measure of financial well-being.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "resources": [
+          {
+            "id": "finance-book-text",
+            "title": "Individual Finance",
+            "url": "https://2012books.lardbucket.org/books/individual-finance/",
+            "source": "Lardbucket open-textbook archive",
+            "why": "An archived textbook develops cash flow, financial statements, and planning concepts. Use it for fundamentals, not for current tax thresholds, regulations, or product terms.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "finance-book-psychology",
+            "title": "The Psychology of Money",
+            "url": "https://www.harriman-house.com/authors/morgan-housel/the-psychology-of-money/9780857197696",
+            "source": "Morgan Housel / Harriman House",
+            "why": "Essays examine how behavior and personal experience shape money decisions. Pair its narrative arguments with your actual records rather than copying someone else's life strategy.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "finance-book-life",
+            "title": "Your Money or Your Life",
+            "url": "https://www.penguinrandomhouse.com/books/303637/your-money-or-your-life-by-vicki-robin-and-joe-dominguez-foreword-by-mr-money-mustache/",
+            "source": "Vicki Robin and Joe Dominguez / Penguin Random House",
+            "why": "Connects spending with time and personal priorities. Evaluate its proposed approach against your obligations, and check current rules before applying any dated financial detail.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "resources": [],
+        "omissionReason": "Product pitches and exceptional success stories can obscure ordinary money trade-offs. This guide prioritizes written public-agency materials and structured teaching over short finance videos."
+      },
+      {
+        "id": "podcasts",
+        "resources": [],
+        "omissionReason": "The initial work is checking records and comparing terms, which benefits from visible worksheets rather than advice delivered without a reader's financial context."
+      },
+      {
+        "id": "open-lectures",
+        "resources": [],
+        "omissionReason": "Household budgeting and consumer tools are the focus; academic finance lectures about valuation and markets are a different track from these everyday foundations."
+      },
+      {
+        "id": "courses",
+        "resources": [
+          {
+            "id": "finance-course-fdic",
+            "title": "How Money Smart Are You?",
+            "url": "https://playmoneysmart.fdic.gov/",
+            "source": "US Federal Deposit Insurance Corporation",
+            "why": "Interactive financial-education scenarios let you practice concepts without buying a product. Use the feedback to identify which everyday money topics need more attention.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "finance-course-young-adults",
+            "title": "Financial Planning for Young Adults",
+            "url": "https://www.coursera.org/learn/financial-planning",
+            "source": "University of Illinois Urbana-Champaign / Coursera",
+            "why": "A structured introduction to planning and financial choices early in adult life. Compare examples with your situation and check current course access terms.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "finance-course-planning",
+            "title": "Personal Financial Planning",
+            "url": "https://www.coursera.org/learn/personal-financial-planning-pf",
+            "source": "Pearson / Coursera",
+            "why": "Connects net worth, income, expenses, and goals to a planning process. Treat ratio calculations as descriptive tools, not automatic prescriptions for your household.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "blogs",
+        "resources": [
+          {
+            "id": "finance-guide-debt",
+            "title": "Debt collection",
+            "url": "https://www.consumerfinance.gov/consumer-tools/debt-collection/",
+            "source": "US Consumer Financial Protection Bureau",
+            "why": "Explains how to identify a debt claim and understand the consumer process. Use official guidance and qualified assistance rather than forum advice about a dispute.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "finance-guide-mortgages",
+            "title": "Mortgages",
+            "url": "https://www.consumerfinance.gov/consumer-tools/mortgages/",
+            "source": "US Consumer Financial Protection Bureau",
+            "why": "Organizes the stages of obtaining and managing a home loan. Read to understand obligations and vocabulary, not as an instruction to buy a home.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "finance-blog-consumer-news",
+            "title": "FDIC Consumer News",
+            "url": "https://www.fdic.gov/consumer-resource-center/fdic-consumer-news",
+            "source": "US Federal Deposit Insurance Corporation",
+            "why": "Public-agency explainers connect banking concepts with consumer questions. Check each article's date and any linked current guidance before acting on a regulatory detail.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "creators",
+        "resources": [],
+        "omissionReason": "Authors are linked through specific books, while product-independent public guidance anchors the path. Following a finance personality is not a substitute for context-aware advice."
+      },
+      {
+        "id": "communities",
+        "resources": [],
+        "omissionReason": "Personal finances involve sensitive records and jurisdiction-specific rights. Public advice threads are excluded to avoid encouraging disclosure or treating strangers' situations as templates."
+      },
+      {
+        "id": "screen",
+        "resources": [],
+        "omissionReason": "Financial success and crisis stories can provide context but do not teach the record-checking and consumer decisions at the center of this guide."
+      }
+    ]
+  },
+  {
+    "id": "investing",
+    "title": "Investing",
+    "aliases": ["investment basics", "portfolio basics", "learn investing"],
+    "summary": "Learn how assets, uncertainty, diversification, and costs shape long-term investment decisions.",
+    "overview": "Investing exchanges money today for an uncertain future stream of payments or resale value. An asset's price is not a promise about its return, and a past result does not guarantee a future one. Different assets expose their owners to different risks: a company can struggle, interest rates can change, inflation can reduce purchasing power, or an investment can be difficult to sell. Diversification spreads exposure, but it does not eliminate loss. Fees, behavior, and the time when money is needed also affect outcomes. Learn how products work before considering a portfolio. This guide offers financial education, not individualized investment advice, a stock tip, or a guaranteed-return strategy.",
+    "concepts": [
+      "Ownership, lending, and asset classes",
+      "Risk versus expected return",
+      "Diversification and concentration",
+      "Time horizon and liquidity",
+      "Compounding and costs",
+      "Behavior, uncertainty, and fraud"
+    ],
+    "sources": [
+      {
+        "title": "FINRA: Investing Basics",
+        "url": "https://www.finra.org/investors/investing/investing-basics"
+      },
+      {
+        "title": "FINRA: Risk",
+        "url": "https://www.finra.org/investors/investing/investing-basics/risk"
+      },
+      {
+        "title": "Investor.gov: Investment Products",
+        "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products"
+      }
+    ],
+    "startHere": [
+      {
+        "resourceId": "invest-foundation-basics",
+        "reason": "Learn the basic decisions and vocabulary before comparing individual products or listening to market forecasts."
+      },
+      {
+        "resourceId": "invest-foundation-risk",
+        "reason": "Describe the kinds of losses and timing constraints that matter before considering any expected return."
+      },
+      {
+        "resourceId": "invest-book-bogle",
+        "reason": "Study a reasoned argument about diversification and costs, while separating a book's position from a guarantee of results."
+      }
+    ],
+    "sections": [
+      {
+        "id": "foundations",
+        "resources": [
+          {
+            "id": "invest-foundation-basics",
+            "title": "Investing Basics",
+            "url": "https://www.finra.org/investors/investing/investing-basics",
+            "source": "Financial Industry Regulatory Authority",
+            "why": "An investor-education map covering foundational decisions and concepts. Use it to formulate questions before researching any particular investment.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "invest-foundation-risk",
+            "title": "Risk",
+            "url": "https://www.finra.org/investors/investing/investing-basics/risk",
+            "source": "Financial Industry Regulatory Authority",
+            "why": "Separates market, business, liquidity, and concentration risks. It explicitly cautions that even a long holding period does not remove the possibility of loss.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "invest-foundation-products",
+            "title": "Investment Products",
+            "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products",
+            "source": "US Securities and Exchange Commission / Investor.gov",
+            "why": "Primary investor guidance on different product types. Understand an instrument's structure and obligations before treating its label as a recommendation.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "resources": [
+          {
+            "id": "invest-book-bogle",
+            "title": "The Little Book of Common Sense Investing",
+            "url": "https://www.wiley.com/en-us/The+Little+Book+of+Common+Sense+Investing%3A+The+Only+Way+to+Guarantee+Your+Fair+Share+of+Stock+Market+Returns%2C+10th+Anniversary+Edition-p-9781119404507",
+            "source": "John C. Bogle / Wiley",
+            "why": "Presents the case for broad indexing and attention to costs. Its title's guarantee language is not a promise that an investment cannot lose money.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "invest-book-malkiel",
+            "title": "A Random Walk Down Wall Street",
+            "url": "https://wwnorton.com/books/A-Random-Walk-Down-Wall-Street/",
+            "source": "Burton G. Malkiel / W. W. Norton",
+            "why": "Examines market behavior and the difficulty of reliably predicting prices. Compare its arguments with evidence rather than using the book as a list of products to buy.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "invest-book-bernstein",
+            "title": "The Four Pillars of Investing, second edition",
+            "url": "https://www.mheducation.com/highered/mhp/product/four-pillars-investing-lessons-building-winning-portfolio.html?viewOption=student",
+            "source": "William J. Bernstein / McGraw Hill",
+            "why": "Connects investment theory, history, behavior, and industry incentives. A broader framework for evaluating decisions after learning the basic risks and vocabulary.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "resources": [],
+        "omissionReason": "This beginner path excludes trading calls and performance-led video pitches, prioritizing inspectable investor education and arguments about risk rather than urgency."
+      },
+      {
+        "id": "podcasts",
+        "resources": [],
+        "omissionReason": "Market commentary can make a learning path feel like a stream of immediate decisions. Written fundamentals are prioritized over reacting to daily forecasts."
+      },
+      {
+        "id": "open-lectures",
+        "resources": [],
+        "omissionReason": "The selected courses provide structured teaching on markets and portfolios; lecture mirrors of the same material are not counted as additional recommendations."
+      },
+      {
+        "id": "courses",
+        "resources": [
+          {
+            "id": "invest-course-yale",
+            "title": "Financial Markets",
+            "url": "https://www.coursera.org/learn/financial-markets-global",
+            "source": "Robert Shiller / Yale University / Coursera",
+            "why": "Places investing within financial institutions, risk management, and behavioral finance. Learn the mechanisms rather than expecting a course to predict market outcomes.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "invest-course-geneva",
+            "title": "Understanding Financial Markets",
+            "url": "https://www.coursera.org/learn/understanding-financial-markets",
+            "source": "University of Geneva / Coursera",
+            "why": "A structured introduction to instruments and market behavior. Use it to compare how assets work, with course examples distinguished from personal portfolio advice.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "invest-course-hec",
+            "title": "Investment Management in an Evolving and Volatile World",
+            "url": "https://www.coursera.org/learn/investment-management",
+            "source": "HEC Paris and AXA Investment Managers / Coursera",
+            "why": "A later, intermediate step on portfolio decisions and risk. Complete the foundations first, and recognize the investment-industry perspective of the provider partnership.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "blogs",
+        "resources": [
+          {
+            "id": "invest-guide-fraud",
+            "title": "How to Avoid Fraud",
+            "url": "https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud",
+            "source": "US Securities and Exchange Commission / Investor.gov",
+            "why": "Introduces checks for suspicious offers and investment professionals. Learning to reject pressure and implausible promises belongs alongside learning about assets.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "invest-blog-insights",
+            "title": "Investor Insights",
+            "url": "https://www.finra.org/investors/insights",
+            "source": "Financial Industry Regulatory Authority",
+            "why": "Source-linked investor explainers cover products, risks, and emerging issues. Choose a relevant article and inspect its date instead of following every market headline.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "invest-guide-tolerance",
+            "title": "Know Your Risk Tolerance",
+            "url": "https://www.finra.org/investors/insights/know-your-risk-tolerance",
+            "source": "Financial Industry Regulatory Authority",
+            "why": "Distinguishes willingness to accept risk from practical constraints. Useful for asking better questions, not for turning a questionnaire into an automatic portfolio prescription.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "creators",
+        "resources": [],
+        "omissionReason": "Books provide identifiable arguments to examine; a separate list of investing personalities could imply that reputation or a following validates current recommendations."
+      },
+      {
+        "id": "communities",
+        "resources": [],
+        "omissionReason": "Public investing groups can amplify speculation, scams, and advice without financial context. This initial path uses education rather than shared trades or portfolio disclosures."
+      },
+      {
+        "id": "screen",
+        "resources": [],
+        "omissionReason": "Market dramas tend to foreground exceptional wins, crises, or misconduct. They are not used to teach ordinary risk, diversification, and costs."
+      }
+    ]
+  },
+  {
+    "id": "data-analysis",
+    "title": "Data Analysis",
+    "aliases": ["data analytics", "analyzing data", "data literacy"],
+    "summary": "Ask answerable questions, inspect evidence, and communicate uncertainty without letting a chart outrun the data.",
+    "overview": "Data analysis turns observations into an argument about a question. Begin by defining what each row represents, how values were measured, and which population the records can describe. A calculation can be perfectly correct and still answer the wrong question if the data are biased, missing, or incomparable. Summaries reveal patterns; variation tells you how much those patterns differ across observations. A relationship between two variables does not by itself show that one caused the other. Keep the steps from raw data to conclusion reproducible, and choose charts that make comparisons legible. The goal is not a clever dashboard, but a claim whose evidence, assumptions, and limitations another person can inspect.",
+    "concepts": [
+      "Questions and units of observation",
+      "Measurement and sampling",
+      "Missing data and cleaning",
+      "Distributions and variation",
+      "Association versus causation",
+      "Reproducibility and honest visualization"
+    ],
+    "sources": [
+      {
+        "title": "NIST/SEMATECH e-Handbook of Statistical Methods",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      },
+      {
+        "title": "Seeing Theory",
+        "url": "https://seeing-theory.brown.edu/"
+      },
+      { "title": "R for Data Science", "url": "https://r4ds.hadley.nz/" }
+    ],
+    "startHere": [
+      {
+        "resourceId": "data-foundation-seeing",
+        "reason": "Build intuition for probability and variation before interpreting a statistical result."
+      },
+      {
+        "resourceId": "data-course-google",
+        "reason": "Follow an analysis workflow from a question through cleaning and communication, rather than beginning with an isolated tool."
+      },
+      {
+        "resourceId": "data-foundation-pandas",
+        "reason": "Practice on a small table and keep a reproducible record of selections, transformations, and summaries."
+      }
+    ],
+    "sections": [
+      {
+        "id": "foundations",
+        "resources": [
+          {
+            "id": "data-foundation-nist",
+            "title": "NIST/SEMATECH e-Handbook of Statistical Methods",
+            "url": "https://www.itl.nist.gov/div898/handbook/",
+            "source": "NIST / SEMATECH",
+            "why": "An extensive reference for exploring and analyzing data. Begin with exploratory methods, and return to technical sections when a specific question calls for them.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "data-foundation-seeing",
+            "title": "Seeing Theory",
+            "url": "https://seeing-theory.brown.edu/",
+            "source": "Brown University project",
+            "why": "Visual explanations develop intuition about probability, inference, and regression. The site is archived; use it as a conceptual reference rather than expecting ongoing updates.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "data-foundation-pandas",
+            "title": "pandas getting-started tutorials",
+            "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/",
+            "source": "pandas documentation",
+            "why": "Introduces practical operations on tabular data with worked examples. Some Python familiarity helps; compare each operation with the question you intend to answer.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "resources": [
+          {
+            "id": "data-book-r4ds",
+            "title": "R for Data Science, second edition",
+            "url": "https://r4ds.hadley.nz/",
+            "source": "Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund",
+            "why": "Connects importing, tidying, transforming, visualizing, and communicating data. Follow one small analysis end to end before collecting additional packages or techniques.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "data-book-python",
+            "title": "Python for Data Analysis, third edition",
+            "url": "https://wesmckinney.com/book/",
+            "source": "Wes McKinney",
+            "why": "A practical reference for Python-based data manipulation. Use the worked examples after basic programming orientation, and check the documentation when software versions differ.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "data-book-statlearning",
+            "title": "An Introduction to Statistical Learning",
+            "url": "https://www.statlearning.com/",
+            "source": "Statistical Learning authors",
+            "why": "A later step from descriptive analysis to statistical modeling. Study validation and uncertainty alongside predictions, rather than judging a model only by its fit.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "resources": [],
+        "omissionReason": "The first path prioritizes examples with inspectable data and code; stand-alone dashboard demonstrations can hide the cleaning and assumptions that determine the result."
+      },
+      {
+        "id": "podcasts",
+        "resources": [],
+        "omissionReason": "Tables, plots, and transformations need visual inspection. Audio discussion is excluded from the initial practice sequence rather than substituting for hands-on analysis."
+      },
+      {
+        "id": "open-lectures",
+        "resources": [],
+        "omissionReason": "Applied courses and references provide the initial workflow; a separate theoretical statistics lecture track would require mathematical prerequisites beyond this beginner path."
+      },
+      {
+        "id": "courses",
+        "resources": [
+          {
+            "id": "data-course-google",
+            "title": "Google Data Analytics Professional Certificate",
+            "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+            "source": "Google / Coursera",
+            "why": "A structured overview of the analysis process and its tools. Review the syllabus and enrollment terms; a credential does not itself establish analytical competence or employment.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "data-course-pandas",
+            "title": "Pandas",
+            "url": "https://www.kaggle.com/learn/pandas",
+            "source": "Kaggle Learn",
+            "why": "Exercises make selecting, grouping, and combining data concrete. Check row counts and intermediate results so a successful command does not conceal a mistaken assumption.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "data-course-viz",
+            "title": "Data Visualization",
+            "url": "https://www.kaggle.com/learn/data-visualization",
+            "source": "Kaggle Learn",
+            "why": "Practice turning data into charts with a programming workflow. Explain the intended comparison and what the graphic leaves out before polishing its appearance.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "blogs",
+        "resources": [
+          {
+            "id": "data-guide-owid",
+            "title": "Our World in Data: FAQs and User Guidelines",
+            "url": "https://ourworldindata.org/faqs",
+            "source": "Our World in Data",
+            "why": "Explains how to use and interpret this publisher's charts and data. Trace definitions and source notes before comparing countries or time periods.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "data-guide-chart",
+            "title": "From Data to Viz",
+            "url": "https://www.data-to-viz.com/",
+            "source": "Yan Holtz and Conor Healy",
+            "why": "A chart-selection guide organized around data structure. Use the suggested forms as candidates, then ask whether they communicate your actual question honestly.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "data-guide-missing",
+            "title": "Working with missing data",
+            "url": "https://pandas.pydata.org/docs/user_guide/missing_data.html",
+            "source": "pandas documentation",
+            "why": "A focused technical guide to absent values and their behavior in calculations. Investigate why data are missing before deciding to drop or fill them.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "creators",
+        "resources": [],
+        "omissionReason": "The path links teaching texts and explainers directly. A creator feed is not needed to establish the reproducible workflow and evidence checks taught here."
+      },
+      {
+        "id": "communities",
+        "resources": [],
+        "omissionReason": "Analysis questions often contain sensitive or licensed datasets. This first path uses supplied exercises rather than encouraging public uploads of raw records."
+      },
+      {
+        "id": "screen",
+        "resources": [],
+        "omissionReason": "Stories about big data can motivate interest but rarely expose the underlying records and assumptions; they are not part of this inspectable-evidence learning path."
+      }
+    ]
+  },
+  {
+    "id": "spanish",
+    "title": "Spanish",
+    "aliases": ["learn spanish", "spanish language", "espanol", "español"],
+    "summary": "Build everyday Spanish through sound, meaningful sentences, listening, and repeated practice.",
+    "overview": "Learning a language means connecting sounds and written forms with meanings you can understand and express. Spanish gives words patterns: nouns and adjectives show grammatical agreement, and verb forms carry information about who acts and when. Those patterns help you build sentences, but grammar alone is not conversation. Start with a small task, such as introducing yourself or describing a routine; listen, read a short model, then try your own version. Return to useful words in different contexts rather than memorizing a long list once. Spanish varies across regions and speakers, so unfamiliar pronunciation or vocabulary is not automatically an error. Aim first for understandable communication and steady comprehension, not instant fluency.",
+    "concepts": [
+      "Sounds, spelling, and stress",
+      "Gender and number agreement",
+      "Verb forms and tense",
+      "Useful phrases in context",
+      "Listening and active recall",
+      "Regional variation and register"
+    ],
+    "sources": [
+      {
+        "title": "SpanishDictionary.com: Grammar guide",
+        "url": "https://www.spanishdict.com/guide"
+      },
+      {
+        "title": "Spanish Grammar in Context",
+        "url": "https://grammar.spanishintexas.org/"
+      },
+      {
+        "title": "Spanish Proficiency Exercises",
+        "url": "https://www.laits.utexas.edu/spe/"
+      }
+    ],
+    "startHere": [
+      {
+        "resourceId": "spanish-course-transfer",
+        "reason": "Begin making and saying short sentences instead of collecting disconnected translations."
+      },
+      {
+        "resourceId": "spanish-book-libro",
+        "reason": "Add a written sequence of vocabulary, grammar, and exercises to support what you hear."
+      },
+      {
+        "resourceId": "spanish-podcast-coffee",
+        "reason": "Practice listening regularly and reuse a few phrases from each lesson in your own speech."
+      }
+    ],
+    "sections": [
+      {
+        "id": "foundations",
+        "resources": [
+          {
+            "id": "spanish-foundation-guide",
+            "title": "Spanish grammar articles and lessons",
+            "url": "https://www.spanishdict.com/guide",
+            "source": "SpanishDictionary.com",
+            "why": "A searchable reference for grammar questions that arise during practice. Read examples in context rather than trying to memorize every rule before speaking.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "spanish-foundation-context",
+            "title": "Spanish Grammar in Context",
+            "url": "https://grammar.spanishintexas.org/",
+            "source": "University of Texas at Austin / COERLL",
+            "why": "Connects grammar explanations with examples from spoken Spanish. Use it to notice how a form communicates meaning instead of treating grammar as an isolated puzzle.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "spanish-foundation-proficiency",
+            "title": "Spanish Proficiency Exercises",
+            "url": "https://www.laits.utexas.edu/spe/",
+            "source": "University of Texas at Austin",
+            "why": "Task-based vocabulary, sample sentences, and transcripts offer models for communication. The legacy video format may need older software; the written materials remain the starting point.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "resources": [
+          {
+            "id": "spanish-book-libro",
+            "title": "Libro Libre: Beginning Spanish",
+            "url": "https://human.libretexts.org/Bookshelves/Languages/Spanish/First-year_Spanish_Bookshelf/Libro_Libre_-_Beginning_Spanish_(Huebener)",
+            "source": "Erin Huebener / Humanities LibreTexts",
+            "why": "An introductory text combines everyday vocabulary, grammatical patterns, and practice. Work through a chapter with spoken examples rather than using it only as a rulebook.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "spanish-book-empecemos",
+            "title": "Beginning Spanish: ¡Empecemos por aquí!",
+            "url": "https://human.libretexts.org/Bookshelves/Languages/Spanish/First-year_Spanish_Bookshelf/Beginning_Spanish_Empecemos_por_aqui_(Ceciliano_and_Notman)",
+            "source": "Ceciliano and Notman / Humanities LibreTexts",
+            "why": "A second introductory route supports communication-focused practice. Choose one main textbook sequence and consult the other when a different explanation would help.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "spanish-book-introduccion",
+            "title": "Introducción al Español",
+            "url": "https://human.libretexts.org/Bookshelves/Languages/Spanish/First-year_Spanish_Bookshelf/Introduccion_al_Espanol_(Palacios)",
+            "source": "Palacios / Humanities LibreTexts",
+            "why": "An introductory Spanish text offers another set of explanations and exercises. Use selected material to reinforce a weak point instead of restarting with each new resource.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "resources": [],
+        "omissionReason": "Audio courses and podcasts already support guided listening; this path avoids an additional stream of disconnected phrase videos before a consistent practice routine is established."
+      },
+      {
+        "id": "podcasts",
+        "resources": [
+          {
+            "id": "spanish-podcast-coffee",
+            "title": "Coffee Break Spanish",
+            "url": "https://coffeebreaklanguages.com/coffeebreakspanish/",
+            "source": "Coffee Break Languages",
+            "why": "Guided audio lessons offer a regular listening routine. Pause to repeat and make your own sentences, and check which materials require enrollment or purchase.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "spanish-podcast-notes",
+            "title": "Notes in Spanish",
+            "url": "https://www.notesinspanish.com/",
+            "source": "Ben Curtis and Marina Diez",
+            "why": "Conversation-based material exposes learners to spoken Spanish in context. Choose an appropriate level and focus on a short passage rather than understanding every word immediately.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "spanish-podcast-news",
+            "title": "News in Slow Spanish",
+            "url": "https://www.newsinslowspanish.com/",
+            "source": "Linguistica 360",
+            "why": "News-oriented audio connects vocabulary to recurring real-world topics. Select material suited to your level and check current access terms for transcripts and lessons.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "open-lectures",
+        "resources": [],
+        "omissionReason": "Language acquisition here centers on listening, recall, and producing sentences; lectures about linguistics would be a different goal from beginner communication."
+      },
+      {
+        "id": "courses",
+        "resources": [
+          {
+            "id": "spanish-course-transfer",
+            "title": "Complete Spanish",
+            "url": "https://www.languagetransfer.org/complete-spanish",
+            "source": "Language Transfer",
+            "why": "An audio teaching sequence encourages you to think through sentence formation. Respond aloud before the explanation rather than treating it as background listening.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "spanish-course-meeting",
+            "title": "Spanish Vocabulary: Meeting People",
+            "url": "https://www.coursera.org/learn/spanish-vocabulary-meeting-people",
+            "source": "University of California, Davis / Coursera",
+            "why": "A structured starting point for everyday introductions and vocabulary. Pair recognition exercises with saying something about your own life.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "spanish-course-culture",
+            "title": "Spanish Vocabulary: Cultural Experience",
+            "url": "https://www.coursera.org/learn/spanish-vocabulary-cultural-experience",
+            "source": "University of California, Davis / Coursera",
+            "why": "A follow-on course places vocabulary within cultural experiences. Begin after an introductory sequence and use context to support recall rather than memorizing translations alone.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "blogs",
+        "resources": [],
+        "omissionReason": "For the initial stage, graded texts and transcript-supported listening provide more scaffolding than an additional collection of ungraded essays or news articles."
+      },
+      {
+        "id": "creators",
+        "resources": [],
+        "omissionReason": "Teachers are linked through complete lessons and listening resources; choosing a consistent practice sequence matters more here than following multiple personal feeds."
+      },
+      {
+        "id": "communities",
+        "resources": [],
+        "omissionReason": "This self-study starting path does not require public profiles or stranger-to-stranger messaging. Conversation exchanges can be considered later with deliberate privacy and moderation choices."
+      },
+      {
+        "id": "screen",
+        "resources": [],
+        "omissionReason": "Full-speed films and series can overwhelm a new learner; level-appropriate audio with explanations is prioritized before unsupported screen immersion."
+      }
+    ]
+  },
+  {
+    "id": "cooking",
+    "title": "Cooking",
+    "aliases": ["learn cooking", "home cooking", "kitchen basics"],
+    "summary": "Understand heat, seasoning, preparation, and food safety so recipes become explainable choices.",
+    "overview": "Cooking changes ingredients through heat, mixing, cutting, and time. A recipe is a useful plan, but equipment, ingredient size, and starting temperature can change the result. Learn to observe: heat can soften, evaporate moisture, or brown a surface; seasoning changes how a dish tastes; consistent preparation helps pieces cook more evenly. Read the whole recipe before starting, organize the steps, and practice a small number of techniques repeatedly. Safety is part of the method, not an optional finishing step: handle raw ingredients carefully, follow appropriate cooking guidance, and store leftovers correctly. Taste where it is safe to do so, adjust deliberately, and record what changed instead of treating one attempt as proof that you cannot cook.",
+    "concepts": [
+      "Preparation and sequencing",
+      "Heat transfer and moisture",
+      "Browning versus cooking through",
+      "Seasoning and balance",
+      "Texture and ingredient size",
+      "Hygiene, doneness, and storage"
+    ],
+    "sources": [
+      {
+        "title": "Good Food: 25 skills every cook should know",
+        "url": "https://www.bbcgoodfood.com/howto/guide/25-skills-every-cook-should-know"
+      },
+      {
+        "title": "Food Standards Agency: Cooking your food",
+        "url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+      },
+      {
+        "title": "Salt Fat Acid Heat",
+        "url": "https://www.saltfatacidheat.com/"
+      }
+    ],
+    "startHere": [
+      {
+        "resourceId": "cooking-foundation-safety",
+        "reason": "Establish safe preparation and cooking habits before experimenting with a recipe."
+      },
+      {
+        "resourceId": "cooking-foundation-skills",
+        "reason": "Choose one basic technique and repeat it with attention to what changes in the ingredients."
+      },
+      {
+        "resourceId": "cooking-book-nosrat",
+        "reason": "Connect individual recipes to broader ideas about seasoning and heat so you can explain your adjustments."
+      }
+    ],
+    "sections": [
+      {
+        "id": "foundations",
+        "resources": [
+          {
+            "id": "cooking-foundation-skills",
+            "title": "25 skills every cook should know",
+            "url": "https://www.bbcgoodfood.com/howto/guide/25-skills-every-cook-should-know",
+            "source": "Good Food",
+            "why": "A practical map of everyday kitchen skills. Choose one technique at a time and practice it deliberately instead of attempting the whole list in one meal.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cooking-foundation-safety",
+            "title": "Cooking your food",
+            "url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food",
+            "source": "UK Food Standards Agency / GOV.UK",
+            "why": "Official guidance introduces safe cooking, reheating, and food handling. Its stated jurisdiction is England, Northern Ireland, and Wales; consult applicable local guidance for specific requirements.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cooking-foundation-onion",
+            "title": "How to cut an onion",
+            "url": "https://www.bbcgoodfood.com/howto/guide/how-cut-onion",
+            "source": "Good Food",
+            "why": "A focused preparation lesson makes a common kitchen task more methodical. Work slowly with a stable board, and prioritize control rather than copying a demonstrator's speed.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "resources": [
+          {
+            "id": "cooking-book-nosrat",
+            "title": "Salt, Fat, Acid, Heat",
+            "url": "https://www.saltfatacidheat.com/",
+            "source": "Samin Nosrat",
+            "why": "The author's companion site introduces the book and its four-part framework. Learn how seasoning and heat guide decisions, rather than treating the framework as a fixed formula.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cooking-book-foodlab",
+            "title": "The Food Lab",
+            "url": "https://wwnorton.com/books/The-Food-Lab/",
+            "source": "J. Kenji López-Alt / W. W. Norton",
+            "why": "Connects kitchen experiments with the mechanisms behind familiar dishes. Compare one controlled change at a time instead of assuming a recipe outcome explains itself.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cooking-book-school",
+            "title": "The New Cooking School Cookbook: Fundamentals",
+            "url": "https://shop.americastestkitchen.com/shop-all-products/cookbooks/new-cooking-school-cookbook.html",
+            "source": "America's Test Kitchen",
+            "why": "A lesson-oriented cookbook connects equipment, technique, and recipes. Use a sequence of related dishes to build a skill rather than collecting unrelated recipes.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "resources": [],
+        "omissionReason": "Demonstration is valuable, but the chosen instructional sites and schools supply it alongside explanations; speed-edited recipe clips are not an additional beginner track."
+      },
+      {
+        "id": "podcasts",
+        "resources": [],
+        "omissionReason": "Early knife work, texture, and doneness benefit from visual guidance and direct observation. Audio food discussion is not used as technique instruction."
+      },
+      {
+        "id": "open-lectures",
+        "resources": [],
+        "omissionReason": "The immediate goal is practical home cooking; lectures on food chemistry would add a separate scientific track rather than replace the chosen hands-on lessons."
+      },
+      {
+        "id": "courses",
+        "resources": [
+          {
+            "id": "cooking-course-rouxbe",
+            "title": "Rouxbe Online Cooking School",
+            "url": "https://www.rouxbe.com/",
+            "source": "Rouxbe",
+            "why": "A technique-oriented school provides a route beyond individual recipes. Choose an appropriate introductory program and review its current requirements and access terms.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cooking-course-atk",
+            "title": "America's Test Kitchen Online Cooking School",
+            "url": "https://www.onlinecookingschool.com/",
+            "source": "America's Test Kitchen",
+            "why": "Expert-led lessons connect explanations with practical kitchen work. Select a basic skill sequence and repeat the exercises before moving to elaborate dishes.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cooking-course-milkstreet",
+            "title": "Milk Street Cooking School",
+            "url": "https://www.177milkstreet.com/milk-street-cooking-school",
+            "source": "Milk Street",
+            "why": "Classes and workshops offer guided practice across cooking techniques. Inspect current formats and terms; the school landing page does not guarantee a particular class remains available.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "blogs",
+        "resources": [
+          {
+            "id": "cooking-guide-rice",
+            "title": "How to cook perfect rice",
+            "url": "https://www.bbcgoodfood.com/howto/guide/veggiestan-how-cook-rice",
+            "source": "Good Food",
+            "why": "A focused guide connects a staple food with water, heat, and timing. Compare the method with the rice variety and equipment you are actually using.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cooking-guide-eggs",
+            "title": "How long to boil an egg",
+            "url": "https://www.bbcgoodfood.com/howto/guide/how-boil-egg-perfectly",
+            "source": "Good Food",
+            "why": "Shows how timing relates to a familiar texture change. Treat examples as a method to observe, with applicable food-safety guidance taking priority over a preferred texture.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "cooking-guide-soup",
+            "title": "How to make soup",
+            "url": "https://www.bbcgoodfood.com/howto/guide/how-make-soup",
+            "source": "Good Food",
+            "why": "A flexible dish helps connect preparation, simmering, and seasoning. Use it to practice explaining each step rather than simply assembling a list of ingredients.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "creators",
+        "resources": [],
+        "omissionReason": "Named cooks are represented by specific instructional books and schools; following personal feeds is not needed to build the small technique repertoire in this path."
+      },
+      {
+        "id": "communities",
+        "resources": [],
+        "omissionReason": "Peer recipe ideas do not establish food-safety requirements. This initial guide uses structured teaching and official handling guidance before open community substitutions."
+      },
+      {
+        "id": "screen",
+        "resources": [],
+        "omissionReason": "Competitive and travel-focused food television emphasizes spectacle or cultural context; it is not used instead of repeatable home-kitchen instruction."
+      }
+    ]
+  },
+  {
+    "id": "photography",
+    "title": "Photography",
+    "aliases": ["learn photography", "camera basics", "digital photography"],
+    "summary": "Use light, timing, and composition to make deliberate images with the camera you already have.",
+    "overview": "A photograph records light from a chosen viewpoint during a chosen interval. Exposure involves how much light reaches the recording surface, while aperture and shutter speed also influence depth of field and motion. Camera settings are tools for an intention, not a substitute for one. Decide what a viewer should notice, then consider the frame, background, distance, and direction of light. Changing your position can matter more than changing your equipment. Make several versions of a simple scene, alter one choice at a time, and compare the results. Learn to distinguish capture decisions from later editing, and consider a subject's privacy and consent alongside technical and visual choices.",
+    "concepts": [
+      "Light and exposure",
+      "Aperture and depth of field",
+      "Shutter speed and motion",
+      "ISO and image noise",
+      "Framing and visual relationships",
+      "Editing, context, and consent"
+    ],
+    "sources": [
+      {
+        "title": "Cambridge in Colour: Camera exposure",
+        "url": "https://www.cambridgeincolour.com/tutorials/camera-exposure.htm"
+      },
+      {
+        "title": "Photography Life: Photography Basics",
+        "url": "https://photographylife.com/photography-basics"
+      },
+      {
+        "title": "Photography Life: What is composition?",
+        "url": "https://photographylife.com/what-is-composition-photography"
+      }
+    ],
+    "startHere": [
+      {
+        "resourceId": "photo-foundation-basics",
+        "reason": "Build a map of the main concepts without assuming that a new camera is the next step."
+      },
+      {
+        "resourceId": "photo-guide-exposure",
+        "reason": "Photograph the same subject with one setting changed at a time and compare motion, depth, and brightness."
+      },
+      {
+        "resourceId": "photo-guide-composition",
+        "reason": "Make several frames by moving and simplifying the scene, then explain which relationships make the image work."
+      }
+    ],
+    "sections": [
+      {
+        "id": "foundations",
+        "resources": [
+          {
+            "id": "photo-foundation-basics",
+            "title": "Photography Basics: The Complete Beginner's Guide",
+            "url": "https://photographylife.com/photography-basics",
+            "source": "Spencer Cox / Photography Life",
+            "why": "A sequenced introduction connects camera decisions with photographic results. Read a chapter, make a small experiment, and compare the images before continuing.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "photo-foundation-cambridge",
+            "title": "Digital Photography Tutorials",
+            "url": "https://www.cambridgeincolour.com/tutorials.htm",
+            "source": "Cambridge in Colour",
+            "why": "Visual concept explainers cover capture and editing without requiring one camera brand. Choose a question raised by your own photographs rather than reading every technical article.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "photo-foundation-nikon",
+            "title": "Nikon Learn & Explore",
+            "url": "https://www.nikonusa.com/learn-and-explore",
+            "source": "Nikon",
+            "why": "A camera manufacturer's educational collection offers examples of technique and equipment use. Separate transferable ideas about light and framing from brand-specific product guidance.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "resources": [
+          {
+            "id": "photo-book-course",
+            "title": "Digital Photography Complete Course",
+            "url": "https://dk.com/en-us/products/9781465436078-digital-photography-complete-course",
+            "source": "DK",
+            "why": "A practice-oriented book connects technical concepts with assignments. Use the progression as a routine, adapting exercises to the controls available on your camera.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "photo-book-exposure",
+            "title": "Understanding Exposure, fourth edition",
+            "url": "https://www.penguinrandomhouse.com/books/248820/understanding-exposure-fourth-edition-by-bryan-peterson/",
+            "source": "Bryan Peterson / Amphoto Books",
+            "why": "A focused treatment of light, aperture, and shutter speed. Recreate simple examples and explain the trade-off behind a setting rather than copying it blindly.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "photo-book-eye",
+            "title": "The Photographer's Eye: Graphic Guide",
+            "url": "https://www.routledge.com/The-Photographers-Eye-Graphic-Guide-Composition-and-Design-for-Better-Digital-Photos/Freeman/p/book/9780240824604",
+            "source": "Michael Freeman / Routledge",
+            "why": "Visual explanations show how arrangements within a frame affect an image. Treat compositional guidance as a way to analyze choices, not a set of compulsory rules.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "resources": [],
+        "omissionReason": "The chosen courses already provide visual instruction; an additional camera-review video stream would shift attention from making photographs to comparing equipment."
+      },
+      {
+        "id": "podcasts",
+        "resources": [],
+        "omissionReason": "The first exercises depend on comparing visible images and settings. Audio conversations about photographers are postponed rather than replacing that visual feedback."
+      },
+      {
+        "id": "open-lectures",
+        "resources": [],
+        "omissionReason": "This initial track is capture and visual practice; academic histories of photography and optics lectures serve different goals from the selected skill courses."
+      },
+      {
+        "id": "courses",
+        "resources": [
+          {
+            "id": "photo-course-cameras",
+            "title": "Cameras, Exposure, and Photography",
+            "url": "https://www.coursera.org/learn/exposure-photography",
+            "source": "Michigan State University / Coursera",
+            "why": "A structured introduction links camera choices to making images. Practice with your existing equipment and review current enrollment terms rather than assuming a specific access model.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "photo-course-control",
+            "title": "Camera Control",
+            "url": "https://www.coursera.org/learn/camera-control",
+            "source": "Michigan State University / Coursera",
+            "why": "A follow-on course develops deliberate use of camera controls. Compare the same scene under different settings so the mechanism is visible in the result.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "photo-course-visual",
+            "title": "Visual Education",
+            "url": "https://visualeducation.com/",
+            "source": "Karl Taylor / Visual Education",
+            "why": "A photography training library offers guided technical demonstrations. Choose an introductory sequence and check program terms before pursuing specialized studio material.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "blogs",
+        "resources": [
+          {
+            "id": "photo-guide-exposure",
+            "title": "Understanding Camera Exposure",
+            "url": "https://www.cambridgeincolour.com/tutorials/camera-exposure.htm",
+            "source": "Cambridge in Colour",
+            "why": "A visual explanation relates aperture, shutter speed, and ISO. Use it to predict a setting change, then test that prediction on a stationary subject.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "photo-guide-composition",
+            "title": "What Is Composition? A Photographer's Guide",
+            "url": "https://photographylife.com/what-is-composition-photography",
+            "source": "Spencer Cox / Photography Life",
+            "why": "Explains composition as the arrangement of elements within an image. Try including, excluding, and repositioning elements before reaching for a new lens.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "photo-guide-strobist",
+            "title": "Lighting 101: Introduction",
+            "url": "https://strobist.blogspot.com/2006/03/lighting-101.html",
+            "source": "David Hobby / Strobist",
+            "why": "An introduction to deliberate off-camera lighting for a later practice stage. Read the dated equipment examples critically and learn the lighting principle before making purchases.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "creators",
+        "resources": [],
+        "omissionReason": "Instructors are linked through their explanations and training resources; the guide prioritizes your own image-making routine over following additional inspiration feeds."
+      },
+      {
+        "id": "communities",
+        "resources": [],
+        "omissionReason": "Public critique requires decisions about image rights, subject consent, and privacy. This initial practice path does not require uploading photographs to an open forum."
+      },
+      {
+        "id": "screen",
+        "resources": [],
+        "omissionReason": "Documentaries about photographers offer context, but this first guide prioritizes making and comparing images over studying a screen portrait of an artist."
+      }
+    ]
+  },
+  {
+    "id": "climate-science",
+    "title": "Climate Science",
+    "aliases": [
+      "climate basics",
+      "climate change science",
+      "global warming science"
+    ],
+    "summary": "Understand Earth's energy balance, evidence for change, and the difference between observations and projections.",
+    "overview": "Climate describes patterns in weather over long periods, not the conditions on a single afternoon. Earth receives energy from the Sun and loses energy to space; changes in that balance alter temperatures and influence the wider climate system. Greenhouse gases affect the escape of heat, while oceans, ice, clouds, and living systems participate in feedbacks and exchanges. Scientists combine measurements, physical understanding, and models to investigate causes and possible futures. A projection depends partly on assumptions about future emissions, so it is not the same thing as an unconditional prediction. Begin with the mechanism and evidence, then ask how each claim was measured and what uncertainty remains. Policy choices involve additional values and trade-offs beyond describing the science.",
+    "concepts": [
+      "Weather versus climate",
+      "Energy balance and greenhouse effect",
+      "Carbon cycle and human emissions",
+      "Feedbacks and ocean heat",
+      "Observations, models, and attribution",
+      "Scenarios and uncertainty"
+    ],
+    "sources": [
+      {
+        "title": "NASA: Evidence",
+        "url": "https://science.nasa.gov/climate-change/evidence/"
+      },
+      {
+        "title": "NASA: Causes",
+        "url": "https://science.nasa.gov/climate-change/causes/"
+      },
+      {
+        "title": "NOAA: Climate change, atmospheric carbon dioxide",
+        "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide"
+      }
+    ],
+    "startHere": [
+      {
+        "resourceId": "climate-foundation-causes",
+        "reason": "Understand the energy-balance mechanism before interpreting a chart or a policy argument."
+      },
+      {
+        "resourceId": "climate-foundation-evidence",
+        "reason": "Compare multiple lines of observation instead of drawing a climate conclusion from a single weather event."
+      },
+      {
+        "resourceId": "climate-lecture-yale",
+        "reason": "Study how the atmosphere and ocean work together, returning to the primer as new mechanisms appear."
+      }
+    ],
+    "sections": [
+      {
+        "id": "foundations",
+        "resources": [
+          {
+            "id": "climate-foundation-causes",
+            "title": "Causes of climate change",
+            "url": "https://science.nasa.gov/climate-change/causes/",
+            "source": "NASA Science",
+            "why": "An agency explanation connects the greenhouse effect with causes of recent warming. Follow the mechanism and supporting references before debating a proposed response.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "climate-foundation-evidence",
+            "title": "Evidence of climate change",
+            "url": "https://science.nasa.gov/climate-change/evidence/",
+            "source": "NASA Science",
+            "why": "Introduces several observational lines of evidence. Compare the timescales and what each measurement establishes rather than treating one chart as the whole case.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "climate-foundation-carbon",
+            "title": "Climate change: atmospheric carbon dioxide",
+            "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide",
+            "source": "NOAA Climate.gov",
+            "why": "A focused explainer connects atmospheric carbon dioxide measurements with climate. Check the displayed series and dates instead of assuming every chart is continuously updated.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "books",
+        "resources": [
+          {
+            "id": "climate-book-discovery",
+            "title": "The Discovery of Global Warming",
+            "url": "https://history.aip.org/climate/reviews.htm",
+            "source": "Spencer Weart / American Institute of Physics",
+            "why": "The author's book companion page introduces a history of climate research. It helps explain how scientific understanding developed through multiple disciplines rather than one discovery.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "climate-book-energy",
+            "title": "Sustainable Energy — Without the Hot Air",
+            "url": "https://www.withouthotair.com/",
+            "source": "David J. C. MacKay",
+            "why": "Quantitative energy reasoning provides context for discussing responses to climate change. Its historical, often UK-based examples are not current US energy estimates or a climate primer.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "climate-book-planetary",
+            "title": "Principles of Planetary Climate",
+            "url": "https://geosci.uchicago.edu/~rtp1/PrinciplesPlanetaryClimate/index.html",
+            "source": "Raymond T. Pierrehumbert / University of Chicago",
+            "why": "The author's companion materials support a deeper physical treatment of climate. This is an advanced extension requiring mathematics, not the first reading for a new learner.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "resources": [],
+        "omissionReason": "The selected open lecture sequences already provide sustained scientific teaching; isolated climate clips are not added as a second, less contextual video track."
+      },
+      {
+        "id": "podcasts",
+        "resources": [],
+        "omissionReason": "Charts, physical mechanisms, and model assumptions benefit from visible references. Audio commentary is not used to establish the foundational evidence in this guide."
+      },
+      {
+        "id": "open-lectures",
+        "resources": [
+          {
+            "id": "climate-lecture-yale",
+            "title": "The Atmosphere, the Ocean, and Environmental Change",
+            "url": "https://oyc.yale.edu/geology-and-geophysics/gg-140",
+            "source": "Ronald B. Smith / Open Yale Courses",
+            "why": "An open course places environmental change within atmospheric and ocean processes. Work through the foundational lessons before attempting to interpret complex feedbacks.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "climate-lecture-warming",
+            "title": "Global Warming Science",
+            "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/",
+            "source": "MIT OpenCourseWare",
+            "why": "A more technical course explores the physical basis of global warming. Use the dated course for mechanisms and learning materials, not as a current monitoring report.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "climate-lecture-dynamics",
+            "title": "Atmosphere, Ocean and Climate Dynamics",
+            "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/",
+            "source": "MIT OpenCourseWare",
+            "why": "Develops a deeper account of interactions in the climate system. Treat it as a later step with physical and mathematical prerequisites, rather than an alternative short primer.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "courses",
+        "resources": [],
+        "omissionReason": "Complete open academic teaching sequences are already listed under open lectures; enrollment-based versions are not counted again as additional course recommendations."
+      },
+      {
+        "id": "blogs",
+        "resources": [
+          {
+            "id": "climate-guide-faq",
+            "title": "Climate change questions and answers",
+            "url": "https://science.nasa.gov/climate-change/faq/",
+            "source": "NASA Science",
+            "why": "Short agency answers help clarify common questions after the primer. Follow linked explanations when a brief answer leaves uncertainty about a mechanism or measurement.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "climate-blog-realclimate",
+            "title": "RealClimate",
+            "url": "https://www.realclimate.org/",
+            "source": "RealClimate contributors",
+            "why": "Scientific commentary discusses research and recurring climate questions. Inspect references and distinguish an author's interpretation from the underlying study.",
+            "verified": "2026-11-21"
+          },
+          {
+            "id": "climate-guide-skeptical",
+            "title": "Climate arguments and scientific explanations",
+            "url": "https://skepticalscience.com/argument.php",
+            "source": "Skeptical Science",
+            "why": "An issue-by-issue index connects common claims with explanations and references. Use it to trace evidence, not to replace reading a source with a slogan.",
+            "verified": "2026-11-21"
+          }
+        ]
+      },
+      {
+        "id": "creators",
+        "resources": [],
+        "omissionReason": "The path anchors claims in agency explainers, academic teaching, and referenced commentary rather than using a separate list of public personalities as evidence."
+      },
+      {
+        "id": "communities",
+        "resources": [],
+        "omissionReason": "Open climate debate can mix physical evidence with political identity. This first path builds source-reading skills before treating a discussion forum as an authority."
+      },
+      {
+        "id": "screen",
+        "resources": [],
+        "omissionReason": "Climate documentaries combine explanation with narrative and advocacy; they are not used instead of inspectable measurements and the physical mechanisms taught here."
+      }
+    ]
   }
 ]

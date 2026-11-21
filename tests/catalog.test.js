@@ -141,10 +141,10 @@ test('catalog rejects the same linked resource being counted in multiple categor
   assert.throws(() => createCatalog([duplicateUrl]), /duplicate resource URL/u);
 });
 
-test('every launch topic has ten complete categories and three unique starting resources', () => {
+test('the fifteen-topic collection preserves launch aliases and complete learning paths', () => {
   const catalog = createCatalog(topics);
 
-  assert.equal(topics.length, 5);
+  assert.equal(topics.length, 15);
   assert.deepEqual(
     catalog.search('LLM').map(({ id }) => id),
     ['large-language-models'],

@@ -1,55 +1,133 @@
 import { expect, test } from '@playwright/test';
+import topics from '../src/data/topics.json' with { type: 'json' };
+import { createCatalog } from '../src/catalog.js';
+
+test('the glossary filters and highlights terms while typing without opening a guide', async ({
+  page,
+}) => {
+  await page.goto('./');
+  await page.getByRole('searchbox', { name: 'Search topics' }).fill('paint');
+  await expect(page.locator('.topic-card')).toHaveCount(1);
+  await expect(page.locator('.topic-card-title mark')).toHaveText('Paint');
+  await expect(page.locator('.resource-card')).toHaveCount(0);
+  await page.getByRole('searchbox', { name: 'Search topics' }).fill('');
+  await expect(
+    page.getByRole('button', { name: 'Explore Sales' }),
+  ).toBeVisible();
+  await expect(page.locator('mark')).toHaveCount(0);
+});
+
+test('topic pages have reloadable URLs and browser back returns to the glossary', async ({
+  page,
+}) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Explore Sales' }).click();
+  await expect(page).toHaveURL(/\/topic-immersion\/\?topic=sales$/u);
+  await expect(
+    page.getByRole('heading', { name: 'A dictionary for the curious.' }),
+  ).toBeHidden();
+  await page.reload();
+  await expect(
+    page.getByRole('heading', { name: 'Sales', exact: true }),
+  ).toBeVisible();
+  await page.getByRole('button', { name: '← All topics' }).click();
+  await expect(page).toHaveURL(/\/topic-immersion\/$/u);
+  await page.goBack();
+  await expect(
+    page.getByRole('heading', { name: 'Sales', exact: true }),
+  ).toBeVisible();
+  await page.goBack();
+  await expect(
+    page.getByRole('button', { name: 'Explore Sales' }),
+  ).toBeVisible();
+});
+
+test('a direct guide URL restores section fragments beneath the Pages prefix', async ({
+  page,
+}) => {
+  await page.goto('./?topic=sales#section-books');
+  await expect(
+    page.getByRole('heading', { name: 'Sales', exact: true }),
+  ).toBeVisible();
+  await expect(page.locator('#section-books')).toBeInViewport();
+  await expect(page).toHaveTitle('Sales — Topic Immersion');
+});
+
+test('an unknown guide URL offers the index instead of unrelated recommendations', async ({
+  page,
+}) => {
+  await page.goto('./?topic=not-a-topic');
+  await expect(
+    page.getByRole('heading', {
+      name: 'That topic is not in this collection yet.',
+    }),
+  ).toBeVisible();
+  await expect(page.locator('.resource-card')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Browse all topics' }).click();
+  await expect(page).toHaveURL(/\/topic-immersion\/$/u);
+  await expect(page.locator('.topic-card')).toHaveCount(topics.length);
+});
+
+test('glossary entry and highlight animation respect reduced motion', async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('./');
+  await page.getByRole('searchbox', { name: 'Search topics' }).fill('paint');
+  await expect(page.locator('.topic-card-title mark')).toHaveText('Paint');
+  for (const selector of ['.topic-card', 'mark']) {
+    expect(
+      await page
+        .locator(selector)
+        .evaluate((node) => getComputedStyle(node).animationName),
+    ).toBe('none');
+  }
+});
 
 test('should keep the desktop collection within one screen and every guide under 3400 pixels', async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto('./');
-  await expect(page.locator('.topic-card')).toHaveCount(5);
+  await expect(page.locator('.topic-card')).toHaveCount(topics.length);
   expect(
     await page.evaluate(() => document.documentElement.scrollHeight),
   ).toBeLessThanOrEqual(900);
 
-  for (const title of [
-    'Sales',
-    'Business Strategy',
-    'Large Language Models',
-    'Violin',
-    'Painting',
-  ]) {
+  for (const { title, sections } of topics) {
     await page.getByRole('button', { name: `Explore ${title}` }).click();
     expect(
       await page.evaluate(() => document.documentElement.scrollHeight),
-      `${title} should need at least 35% less scrolling than the original layout`,
+      `${title} should stay within the compact reading-layout budget`,
     ).toBeLessThanOrEqual(3400);
     await expect(page.locator('.resource-card')).toHaveCount(
-      title === 'Business Strategy' ? 30 : 27,
+      sections.reduce((count, section) => count + section.resources.length, 0),
     );
     await page.getByRole('button', { name: '← All topics' }).click();
   }
 });
 
-test('should keep mobile topic choices under 1250 pixels without hiding their descriptions', async ({
+test('should keep the expanded mobile index compact without hiding descriptions', async ({
   page,
 }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto('./');
-  await expect(page.locator('.topic-card')).toHaveCount(5);
+  await expect(page.locator('.topic-card')).toHaveCount(topics.length);
   expect(
     await page.evaluate(() => document.documentElement.scrollHeight),
-  ).toBeLessThanOrEqual(1250);
+  ).toBeLessThanOrEqual(2600);
   for (const description of await page.locator('.topic-card-summary').all()) {
     await expect(description).toBeVisible();
   }
 });
 
-test('the home page offers a labeled search and the five curated topic choices', async ({
+test('the home page offers a labeled search and preserves the launch topic choices', async ({
   page,
 }) => {
   await page.goto('./');
 
   await expect(
-    page.getByRole('heading', { name: 'Learn a subject from the ground up.' }),
+    page.getByRole('heading', { name: 'A dictionary for the curious.' }),
   ).toBeVisible();
   await expect(
     page.getByRole('searchbox', { name: 'Search topics' }),
@@ -107,7 +185,7 @@ test('an unknown search clears the selected topic and offers a reset', async ({
     }),
   ).toBeVisible();
   await expect(page.locator('.resource-card')).toHaveCount(0);
-  await page.getByRole('button', { name: 'Browse all five topics' }).click();
+  await page.getByRole('button', { name: 'Browse all topics' }).click();
   await expect(
     page.getByRole('button', { name: 'Explore Painting' }),
   ).toBeVisible();
@@ -152,7 +230,9 @@ test('an ambiguous partial search presents distinct topic choices', async ({
   await expect(
     page.getByRole('button', { name: 'Explore Painting' }),
   ).toBeVisible();
-  await expect(page.locator('.topic-card')).toHaveCount(3);
+  await expect(page.locator('.topic-card')).toHaveCount(
+    createCatalog(topics).search('ing').length,
+  );
 });
 
 test('the failed catalog load shows an actionable retry', async ({ page }) => {
@@ -249,7 +329,7 @@ for (const [name, response] of [
     ).toBeDisabled();
     await page.unroute('**/data/topics.json');
     await page.getByRole('button', { name: 'Try again' }).click();
-    await expect(page.locator('.topic-card')).toHaveCount(5);
+    await expect(page.locator('.topic-card')).toHaveCount(topics.length);
   });
 }
 
@@ -260,7 +340,7 @@ test('should return to the full unselected collection when submitting an empty q
   await page.getByRole('button', { name: 'Explore Sales' }).click();
   await page.getByRole('searchbox', { name: 'Search topics' }).fill('  ');
   await page.getByRole('button', { name: 'Explore', exact: true }).click();
-  await expect(page.locator('.topic-card')).toHaveCount(5);
+  await expect(page.locator('.topic-card')).toHaveCount(topics.length);
   await expect(page.locator('.resource-card')).toHaveCount(0);
 });
 
@@ -281,19 +361,11 @@ test('untrusted search text is not rendered as executable markup', async ({
   await expect(page.locator('img')).toHaveCount(0);
 });
 
-test('all five topics have three valid starting steps and three picks per populated section', async ({
+test('all topics have three valid starting steps and three picks per populated section', async ({
   page,
 }) => {
   await page.goto('./');
-  const titles = [
-    'Sales',
-    'Business Strategy',
-    'Large Language Models',
-    'Violin',
-    'Painting',
-  ];
-
-  for (const title of titles) {
+  for (const { title, sections } of topics) {
     await page.getByRole('button', { name: `Explore ${title}` }).click();
     await expect(
       page.getByRole('heading', { name: title, exact: true }),
@@ -303,7 +375,7 @@ test('all five topics have three valid starting steps and three picks per popula
 
     const resourceSections = page.locator('.resource-section');
     await expect(resourceSections).toHaveCount(
-      title === 'Business Strategy' ? 10 : 9,
+      sections.filter((section) => section.resources.length > 0).length,
     );
     for (const section of await resourceSections.all()) {
       await expect(section.locator('.resource-card')).toHaveCount(3);
@@ -318,7 +390,7 @@ test('all five topics have three valid starting steps and three picks per popula
   }
 });
 
-test('should preserve readable layout at double text size across the five topics', async ({
+test('should preserve readable layout at double text size across all topics', async ({
   page,
 }) => {
   await page.setViewportSize({ width: 768, height: 1024 });
@@ -327,13 +399,7 @@ test('should preserve readable layout at double text size across the five topics
     document.documentElement.style.fontSize = '200%';
   });
 
-  for (const title of [
-    'Sales',
-    'Business Strategy',
-    'Large Language Models',
-    'Violin',
-    'Painting',
-  ]) {
+  for (const { title } of topics) {
     await page.getByRole('button', { name: `Explore ${title}` }).click();
     expect(
       await page.evaluate(

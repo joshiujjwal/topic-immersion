@@ -2,9 +2,9 @@
 
 ## Overview
 
-Topic Immersion is a one-page, beginner-first editorial website. A reader chooses or searches a topic, gets a concise explanation of its underlying ideas, and follows a small curated learning path through external resources.
+Topic Immersion is a beginner-first editorial website with a dictionary-style index and newspaper-style topic views. A reader filters or chooses a subject, opens its shareable guide, gets a concise explanation of its underlying ideas, and follows a small curated learning path through external resources.
 
-The launch catalog covers Sales, Business Strategy, Large Language Models (LLMs), Violin, and Painting. Search is local against those five reviewed entries. Unknown topics receive an explicit no-match message, not generated or scraped content.
+The launch catalog covers Sales, Business Strategy, Large Language Models (LLMs), Violin, and Painting. The expanded catalog adds ten manually curated subjects following review of U.S. search-interest research. The reviewed Google reports do not establish a top-ten learning-topic ranking; these additions are editorial selections, not verified Trends leaders. Search remains local against reviewed entries. Unknown topics receive an explicit no-match message, not generated or scraped content.
 
 ## Problem
 
@@ -12,9 +12,9 @@ Useful learning material is scattered across books, videos, classes, essays, pod
 
 ## User journey
 
-1. A visitor sees a short introduction, a labeled search form, and five topic choices; no topic is selected initially.
-2. The visitor selects a topic or searches its title or alias.
-3. The page presents an original foundations primer, key concepts, a reasoned three-step path, and in-page navigation for relevant content categories.
+1. A visitor sees search at the top, a short introduction, and an alphabetically grouped glossary; no topic is selected initially.
+2. Typing filters titles and aliases immediately and highlights matching title text without opening a guide. Submitting a single match or selecting an entry opens its topic view.
+3. A shareable `?topic=<id>` URL presents a newspaper-style foundations primer, key concepts, a reasoned three-step path, and in-page navigation for relevant content categories. Reload, browser back/forward, and the all-topics control preserve navigation.
 4. The visitor opens source-linked recommendation cards.
 5. An unknown query displays a helpful no-match state and does not preserve unrelated recommendations as if they matched.
 
@@ -22,9 +22,11 @@ Useful learning material is scattered across books, videos, classes, essays, pod
 
 ### Functional
 
-- [ ] Show exactly the five approved topics and a labeled, keyboard-operable search form.
+- [ ] Show fifteen reviewed topics in an alphabetical glossary and a labeled, keyboard-operable search form above it.
 - [ ] Match titles and explicit aliases case-insensitively, ignoring surrounding and repeated whitespace. Match substrings when no exact match exists.
-- [ ] Select one match, show selectable choices for multiple matches, and show an honest no-match for zero matches.
+- [ ] Filter selectable choices live, highlight matching text safely, and show an honest no-match for zero matches. Only explicit selection or single-match form submission opens a guide.
+- [ ] Use lightweight entry/highlight animation and honor reduced-motion preferences.
+- [ ] Open guides at shareable query URLs, restore them on reload/history navigation, and report unknown IDs without showing unrelated recommendations.
 - [ ] Empty search and reset return to the unselected topic chooser.
 - [ ] Provide an original overview, relevant key concepts, source references, and a three-step path referencing three distinct resources within the selected topic.
 - [ ] Present ten possible resource sections: foundations, books, YouTube, podcasts, open lectures, courses, blogs and essays, creators, communities and subreddits, and movies and TV together.
@@ -39,14 +41,18 @@ Useful learning material is scattered across books, videos, classes, essays, pod
 
 - [ ] No framework, backend, CMS, runtime account, data collection, or external search dependency.
 - [ ] Semantic HTML, keyboard operation, visible focus, announced state changes, and readable contrast.
-- [ ] Responsive one-page layout with no horizontal overflow at mobile widths or text zoom.
-- [ ] Compact newspaper-style typography and ruled columns rather than oversized boxed cards. At 1440×900, the chooser fits within one screen and complete guides stay below 3400px in height. At 375×812, the chooser stays below 1250px; all topic descriptions remain visible.
+- [ ] Responsive glossary and topic views with no horizontal overflow at mobile widths or text zoom.
+- [ ] Compact dictionary/newspaper typography and ruled columns rather than oversized boxed cards. At 1440×900, the index fits within one screen and complete guides stay below 3400px in height. At 375×812, the fifteen-topic index stays below 2600px; all topic descriptions remain visible.
 - [ ] Keep complete recommendation text visible, with no nested scroll areas. Reflow category columns to the available width and text size.
 - [ ] System typography and lightweight assets; no required third-party fonts, tracking scripts, or media embeds.
 - [ ] CI tests the static site without relying on live third-party resource availability.
 - [ ] Publishing uploads only `src/` after required quality checks pass.
 
 ## Topics and aliases
+
+The expanded collection adds AI Literacy, Python, Cybersecurity, Personal Finance,
+Investing, Data Analysis, Spanish, Cooking, Photography, and Climate Science.
+The catalog records their deliberate aliases. The original launch aliases remain:
 
 | Topic                 | Example aliases                 |
 | --------------------- | ------------------------------- |
@@ -56,7 +62,7 @@ Useful learning material is scattered across books, videos, classes, essays, pod
 | Violin                | violin                          |
 | Painting              | painting, visual painting       |
 
-Aliases are deliberate editorial entries, not fuzzy matches. Exact alias collisions across topics are invalid. `brain-computer interfaces` is an example unsupported query, not a launch topic.
+Aliases are deliberate editorial entries, not fuzzy matches. Exact alias collisions across topics are invalid. `brain-computer interfaces` is an example unsupported query, not a curated topic.
 
 ## Data model
 
@@ -90,7 +96,7 @@ These sections are an editorial taxonomy, not quotas by provider. A relevant cat
 
 ### Browser page
 
-The browser loads `data/topics.json` relative to the JavaScript module URL. It exposes search, topic selection, reset, section navigation, and a retry action for catalog load failures. In-memory selection is not persisted across reloads.
+The browser loads `data/topics.json` relative to the JavaScript module URL. It exposes live filtering, topic selection, reset, section navigation, and a retry action for catalog load failures. Topic selection is represented by `?topic=<id>` without requiring a backend or separate HTML files. Resource fragments remain compatible with the project prefix.
 
 ## Editorial policy
 
@@ -124,7 +130,7 @@ The browser loads `data/topics.json` relative to the JavaScript module URL. It e
 
 ## Acceptance criteria
 
-- Five topics and approved aliases work locally.
+- Fifteen topics and their reviewed aliases work locally; the original five remain available.
 - Each has original foundations copy and a valid three-step resource path.
 - Each category contains exactly three verified recommendations or a specific omission reason.
 - A missing topic never receives fabricated or stale results.
@@ -135,7 +141,7 @@ The browser loads `data/topics.json` relative to the JavaScript module URL. It e
 
 ## Out of scope
 
-Arbitrary-topic recommendations, AI generation, scraping, live aggregation, user accounts, bookmarks, saved progress, CMS, embedded players, payments, analytics, separate topic pages, and automatic Netflix/regional streaming availability.
+Arbitrary-topic recommendations, AI generation, scraping, live aggregation, user accounts, bookmarks, saved progress, CMS, embedded players, payments, analytics, server-routed topic pages, and automatic Netflix/regional streaming availability.
 
 ## Open questions
 
